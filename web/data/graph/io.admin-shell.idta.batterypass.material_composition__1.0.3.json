@@ -1,0 +1,567 @@
+{
+  "meta": {
+    "namespace": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#",
+    "meta_model": "SAMM 2.2.0",
+    "model_family": "SAMM",
+    "model_name": "batterypass.material_composition",
+    "model_version": "1.0.3",
+    "source": "idta",
+    "status": "release",
+    "release_date": null,
+    "release_notes": null,
+    "dependencies": [],
+    "path": "data/smt-semantic-models/io.admin-shell.idta.batterypass.material_composition/1.0.3/MaterialComposition.ttl"
+  },
+  "nodes": [
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#MaterialComposition",
+      "label": "MaterialComposition",
+      "kind": "Aspect",
+      "preferredName": "Material Composition",
+      "description": "Mandatory data: Battery chemistry; critical raw materials; materials used in the cathode, anode, and \nelectrolyte; hazardous substances; impact of substances on the environment and on human health or \nsafety."
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#batteryChemistry",
+      "label": "batteryChemistry",
+      "kind": "Property",
+      "preferredName": "product chemistry",
+      "description": "\n\tComposition of a product in general terms by specifying the cathode and anode active material as well as electrolyte.\n\t\n\t\nDIN DKE Spec 99100:2025-02 chapter reference: 6.5.2\n\t"
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#batteryMaterials",
+      "label": "batteryMaterials",
+      "kind": "Property",
+      "preferredName": "battery materials",
+      "description": "\n\tInformation on the detailed composition of the battery.\n\t\n\tInformation on the detailed composition must include materials used in the cathode, anode and electrolyte.\n\t\n\tMaterials in the battery should be reported above a concentration of 1% weight by weight. Thereby, the threshold of 1% should be determined as the overall content of the material in the battery in relation to the mass of the entire battery.\n\tCritical raw materials must be reported if present in the battery in a concentration of more than 0,1% weight by weight.\n\t\n\t\nDIN DKE Spec 99100:2025-02 chapter reference: 6.5.3-6.5.4\n\t"
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#hazardousSubstances",
+      "label": "hazardousSubstances",
+      "kind": "Property",
+      "preferredName": "hazardous substances",
+      "description": "\n    Information on hazardous substances other than mercury, cadmium, or lead contained in the battery.\n\t\n    Hazardous substances also being substances of very high concern, as defined under the RegulationEC No1907/2006 (“REACH Regulation”) should be reported on if exceeding a threshold of 0,1% weight by weight.\n\t\n\t\nDIN DKE Spec 99100:2025-02 chapter reference: 6.5.4 - 6.5.6\n\t"
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#shortName",
+      "label": "shortName",
+      "kind": "Property",
+      "preferredName": "short name",
+      "description": "Short name.",
+      "external_refs": [
+        {
+          "predicate": "characteristic",
+          "target_local": "Text",
+          "target_model": "org.eclipse.esmf.samm:characteristic@2.2.0",
+          "target_source": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#clearName",
+      "label": "clearName",
+      "kind": "Property",
+      "preferredName": "clear name",
+      "description": "Clear name.",
+      "external_refs": [
+        {
+          "predicate": "characteristic",
+          "target_local": "Text",
+          "target_model": "org.eclipse.esmf.samm:characteristic@2.2.0",
+          "target_source": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#batteryMaterialLocation",
+      "label": "batteryMaterialLocation",
+      "kind": "Property",
+      "preferredName": "location",
+      "description": "Battery component that relates to the material."
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#batteryMaterialIdentifier",
+      "label": "batteryMaterialIdentifier",
+      "kind": "Property",
+      "preferredName": "material identifier",
+      "description": "Identifier of material. \n\n   The materials should be named using a public standard or agreed nomenclature, \n   which refers e.g. to the nomenclature of IUPAC or related identifiers such as the CAS (Chemical Abstracts Service) number. \n   \n   \nDIN DKE Spec 99100:2025-02 chapter reference: 6.5.4 k)\n   ",
+      "external_refs": [
+        {
+          "predicate": "characteristic",
+          "target_local": "Text",
+          "target_model": "org.eclipse.esmf.samm:characteristic@2.2.0",
+          "target_source": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#batteryMaterialName",
+      "label": "batteryMaterialName",
+      "kind": "Property",
+      "preferredName": "name",
+      "description": "Clear name of Material.\n\n Alphanumeric character string which describes the object.",
+      "external_refs": [
+        {
+          "predicate": "characteristic",
+          "target_local": "Text",
+          "target_model": "org.eclipse.esmf.samm:characteristic@2.2.0",
+          "target_source": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#batteryMaterialMass",
+      "label": "batteryMaterialMass",
+      "kind": "Property",
+      "preferredName": "weight",
+      "description": "Weight of component material in Kilogram."
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#isCriticalRawMaterial",
+      "label": "isCriticalRawMaterial",
+      "kind": "Property",
+      "preferredName": "is critical raw material",
+      "description": "The battery passport must contain information on the critical raw materials present in the battery.\n\nThe information on the critical raw materials must also be provided on the battery label.\nPer Annex VI, Part A(10), critical raw materials must be reported if present in the battery in a concentration of more than 0,1 % weight by weight. ",
+      "external_refs": [
+        {
+          "predicate": "characteristic",
+          "target_local": "Boolean",
+          "target_model": "org.eclipse.esmf.samm:characteristic@2.2.0",
+          "target_source": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#hazardousSubstanceClass",
+      "label": "hazardousSubstanceClass",
+      "kind": "Property",
+      "preferredName": "class",
+      "description": "Battery Regulation narrows reporting to substances falling under defined hazard classes and categories of the CLP regulation."
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#hazardousSubstanceName",
+      "label": "hazardousSubstanceName",
+      "kind": "Property",
+      "preferredName": "name",
+      "description": "Clear name of hazardous substance.",
+      "external_refs": [
+        {
+          "predicate": "characteristic",
+          "target_local": "Text",
+          "target_model": "org.eclipse.esmf.samm:characteristic@2.2.0",
+          "target_source": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#hazardousSubstanceConcentration",
+      "label": "hazardousSubstanceConcentration",
+      "kind": "Property",
+      "preferredName": "concentration",
+      "description": "Concentration of hazardous substance."
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#hazardousSubstanceImpact",
+      "label": "hazardousSubstanceImpact",
+      "kind": "Property",
+      "preferredName": "impact",
+      "description": "Impact statements based on, e.g., REACH or GHS for all hazard classes applicable to substances in the battery."
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#hazardousSubstanceLocation",
+      "label": "hazardousSubstanceLocation",
+      "kind": "Property",
+      "preferredName": "location",
+      "description": "\n     Location on a (sub-)component-level of the hazardous substance\n   "
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#hazardousSubstanceIdentifier",
+      "label": "hazardousSubstanceIdentifier",
+      "kind": "Property",
+      "preferredName": "material identifier  of hazardous substance",
+      "description": "Material identifier of hazardous substance.",
+      "external_refs": [
+        {
+          "predicate": "characteristic",
+          "target_local": "Text",
+          "target_model": "org.eclipse.esmf.samm:characteristic@2.2.0",
+          "target_source": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#componentName",
+      "label": "componentName",
+      "kind": "Property",
+      "preferredName": "name",
+      "description": null,
+      "external_refs": [
+        {
+          "predicate": "characteristic",
+          "target_local": "Text",
+          "target_model": "org.eclipse.esmf.samm:characteristic@2.2.0",
+          "target_source": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#componentId",
+      "label": "componentId",
+      "kind": "Property",
+      "preferredName": "component ID",
+      "description": "Identifier of the component.",
+      "external_refs": [
+        {
+          "predicate": "characteristic",
+          "target_local": "Text",
+          "target_model": "org.eclipse.esmf.samm:characteristic@2.2.0",
+          "target_source": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryChemistryEntityList",
+      "label": "BatteryChemistryEntityList",
+      "kind": "Characteristic",
+      "preferredName": "battery chemistry",
+      "description": "Detailed composition, including materials used in the cathode, anode, and electrolyte.\nAll common cells have two electrodes and an electrolyte. The specific combination of materials used to make these components is called \"chemistry.\" A cell's chemistry largely determines its properties, while most variations within it are caused by additives, purification, and design elements.\n\nEUBR: Annex XIII (1b) ? Annex VI Part A (7)"
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryMaterialLocation",
+      "label": "BatteryMaterialLocation",
+      "kind": "Characteristic",
+      "preferredName": "location",
+      "description": null
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#HazardousSubstanceLocation",
+      "label": "HazardousSubstanceLocation",
+      "kind": "Characteristic",
+      "preferredName": "location of hazardous substance",
+      "description": "Location on a (sub-)component-level of a hazardous substance."
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryMaterialList",
+      "label": "BatteryMaterialList",
+      "kind": "Characteristic",
+      "preferredName": "battery materials",
+      "description": "Detailed composition, including materials used in the cathode, anode, and electrolyte\n\nEUBR: Annex XIII (2a)"
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#HazardousSubstancesList",
+      "label": "HazardousSubstancesList",
+      "kind": "Characteristic",
+      "preferredName": "hazardous substances",
+      "description": "Hazardous substances contained in the battery other than mercury, cadmium or lead. Substance as a chemical element and its compounds in the natural state or the result of a manufacturing process (ECHA). Battery Regulation narrows reporting to substances falling under defined hazard classes and categories of the CLP regulation.\n\nEUBR: Annex XIII (1b) ? Annex VI Part A (8)"
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#ImpactList",
+      "label": "ImpactList",
+      "kind": "Characteristic",
+      "preferredName": null,
+      "description": null,
+      "external_refs": [
+        {
+          "predicate": "dataType",
+          "target_local": "string",
+          "target_model": "",
+          "target_source": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryChemistry",
+      "label": "BatteryChemistry",
+      "kind": "Entity",
+      "preferredName": "chemistry",
+      "description": "Chemistry of battery."
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryMaterial",
+      "label": "BatteryMaterial",
+      "kind": "Entity",
+      "preferredName": "material",
+      "description": "Material of battery."
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#HazardousSubstance",
+      "label": "HazardousSubstance",
+      "kind": "Entity",
+      "preferredName": "hazardous substance",
+      "description": "Hazardous substances (No. 19-23): Name (agreed substance nomenclature, e.g. IUPAC or chemical name) all hazardous substance (as any substance that poses a threat to human health and the environment'). Suggested above 0.1 % weight by weight within each (sub-)component."
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryComponentEntity",
+      "label": "BatteryComponentEntity",
+      "kind": "Entity",
+      "preferredName": "battery component",
+      "description": "Battery component."
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#WeightInKilogram",
+      "label": "WeightInKilogram",
+      "kind": "Characteristic",
+      "preferredName": null,
+      "description": null,
+      "external_refs": [
+        {
+          "predicate": "dataType",
+          "target_local": "float",
+          "target_model": "",
+          "target_source": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#HazardousSubstanceConcentrationCharacteristic",
+      "label": "HazardousSubstanceConcentrationCharacteristic",
+      "kind": "Characteristic",
+      "preferredName": null,
+      "description": null,
+      "external_refs": [
+        {
+          "predicate": "dataType",
+          "target_local": "double",
+          "target_model": "",
+          "target_source": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#Impact",
+      "label": "Impact",
+      "kind": "Characteristic",
+      "preferredName": "impact",
+      "description": "Impact.",
+      "external_refs": [
+        {
+          "predicate": "dataType",
+          "target_local": "string",
+          "target_model": "",
+          "target_source": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#CASNumberConstraint",
+      "label": "CASNumberConstraint",
+      "kind": "Characteristic",
+      "preferredName": null,
+      "description": null
+    },
+    {
+      "id": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#HazardousSubstanceClassEnum",
+      "label": "HazardousSubstanceClassEnum",
+      "kind": "Characteristic",
+      "preferredName": null,
+      "description": null,
+      "external_refs": [
+        {
+          "predicate": "dataType",
+          "target_local": "string",
+          "target_model": "",
+          "target_source": "unknown"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryChemistry",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#shortName",
+      "label": "properties",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryChemistry",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#clearName",
+      "label": "properties",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryMaterial",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#batteryMaterialLocation",
+      "label": "properties",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryMaterial",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#batteryMaterialIdentifier",
+      "label": "properties",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryMaterial",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#batteryMaterialName",
+      "label": "properties",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryMaterial",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#batteryMaterialMass",
+      "label": "properties",
+      "optional": true
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryMaterial",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#isCriticalRawMaterial",
+      "label": "properties",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#HazardousSubstance",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#hazardousSubstanceClass",
+      "label": "properties",
+      "optional": true
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#HazardousSubstance",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#hazardousSubstanceName",
+      "label": "properties",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#HazardousSubstance",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#hazardousSubstanceIdentifier",
+      "label": "properties",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#HazardousSubstance",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#hazardousSubstanceConcentration",
+      "label": "properties",
+      "optional": true
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#HazardousSubstance",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#hazardousSubstanceImpact",
+      "label": "properties",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#HazardousSubstance",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#hazardousSubstanceLocation",
+      "label": "properties",
+      "optional": true
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryComponentEntity",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#componentName",
+      "label": "properties",
+      "optional": true
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryComponentEntity",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#componentId",
+      "label": "properties",
+      "optional": true
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#batteryChemistry",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryChemistryEntityList",
+      "label": "characteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#batteryMaterials",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryMaterialList",
+      "label": "characteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#hazardousSubstances",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#HazardousSubstancesList",
+      "label": "characteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#batteryMaterialLocation",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryMaterialLocation",
+      "label": "characteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#batteryMaterialMass",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#WeightInKilogram",
+      "label": "characteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#hazardousSubstanceConcentration",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#HazardousSubstanceConcentrationCharacteristic",
+      "label": "characteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#hazardousSubstanceImpact",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#ImpactList",
+      "label": "characteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#hazardousSubstanceLocation",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#HazardousSubstanceLocation",
+      "label": "characteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryChemistryEntityList",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryChemistry",
+      "label": "dataType",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryMaterialList",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryMaterial",
+      "label": "dataType",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#HazardousSubstancesList",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#HazardousSubstance",
+      "label": "dataType",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryMaterialLocation",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryComponentEntity",
+      "label": "dataType",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#HazardousSubstanceLocation",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#BatteryComponentEntity",
+      "label": "dataType",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#ImpactList",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#Impact",
+      "label": "elementCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#MaterialComposition",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#batteryChemistry",
+      "label": "properties",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#MaterialComposition",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#batteryMaterials",
+      "label": "properties",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#MaterialComposition",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#hazardousSubstances",
+      "label": "properties",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#hazardousSubstanceClass",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.material_composition:1.0.3#HazardousSubstanceClassEnum",
+      "label": "characteristic",
+      "optional": false
+    }
+  ]
+}

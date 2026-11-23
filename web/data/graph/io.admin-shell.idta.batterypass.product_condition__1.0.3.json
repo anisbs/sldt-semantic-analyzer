@@ -11,14 +11,8 @@
     "release_notes": null,
     "dependencies": [
       {
-        "name": "batterypass.product_condition",
-        "version": "1.0.0",
-        "family": "SAMM",
-        "source": "idta"
-      },
-      {
         "name": "handover_documentation",
-        "version": "2.0.0",
+        "version": "2.0.1",
         "family": "SAMM",
         "source": "idta"
       },
@@ -37,75 +31,7 @@
       "label": "ProductCondition",
       "kind": "Aspect",
       "preferredName": "Product Condition",
-      "description": "Covers all battery lifetime relevant properties.",
-      "external_refs": [
-        {
-          "predicate": "properties",
-          "target_local": "energyThroughput",
-          "target_model": "batterypass.product_condition@1.0.0",
-          "target_source": "idta"
-        },
-        {
-          "predicate": "properties",
-          "target_local": "capacityThroughput",
-          "target_model": "batterypass.product_condition@1.0.0",
-          "target_source": "idta"
-        },
-        {
-          "predicate": "properties",
-          "target_local": "stateOfCertifiedEnergy",
-          "target_model": "batterypass.product_condition@1.0.0",
-          "target_source": "idta"
-        },
-        {
-          "predicate": "properties",
-          "target_local": "remainingEnergy",
-          "target_model": "batterypass.product_condition@1.0.0",
-          "target_source": "idta"
-        },
-        {
-          "predicate": "properties",
-          "target_local": "remainingCapacity",
-          "target_model": "batterypass.product_condition@1.0.0",
-          "target_source": "idta"
-        },
-        {
-          "predicate": "properties",
-          "target_local": "negativeEvents",
-          "target_model": "batterypass.product_condition@1.0.0",
-          "target_source": "idta"
-        },
-        {
-          "predicate": "properties",
-          "target_local": "remainingPowerCapability",
-          "target_model": "batterypass.product_condition@1.0.0",
-          "target_source": "idta"
-        },
-        {
-          "predicate": "properties",
-          "target_local": "evolutionOfSelfDischarge",
-          "target_model": "batterypass.product_condition@1.0.0",
-          "target_source": "idta"
-        },
-        {
-          "predicate": "properties",
-          "target_local": "currentSelfDischargingRate",
-          "target_model": "batterypass.product_condition@1.0.0",
-          "target_source": "idta"
-        },
-        {
-          "predicate": "properties",
-          "target_local": "remainingRoundTripEnergyEfficiency",
-          "target_model": "batterypass.product_condition@1.0.0",
-          "target_source": "idta"
-        },
-        {
-          "predicate": "properties",
-          "target_local": "stateOfCharge",
-          "target_model": "batterypass.product_condition@1.0.0",
-          "target_source": "idta"
-        }
-      ]
+      "description": "Covers all battery lifetime relevant properties."
     },
     {
       "id": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#informationOnAccidents",
@@ -1320,13 +1246,79 @@
     },
     {
       "source": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#ProductCondition",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#energyThroughput",
+      "label": "properties",
+      "optional": true
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#ProductCondition",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#capacityThroughput",
+      "label": "properties",
+      "optional": true
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#ProductCondition",
       "target": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#numberOfFullCycles",
       "label": "properties",
       "optional": false
     },
     {
       "source": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#ProductCondition",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#stateOfCertifiedEnergy",
+      "label": "properties",
+      "optional": true
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#ProductCondition",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#remainingEnergy",
+      "label": "properties",
+      "optional": true
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#ProductCondition",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#remainingCapacity",
+      "label": "properties",
+      "optional": true
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#ProductCondition",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#negativeEvents",
+      "label": "properties",
+      "optional": true
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#ProductCondition",
       "target": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#temperatureInformation",
+      "label": "properties",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#ProductCondition",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#remainingPowerCapability",
+      "label": "properties",
+      "optional": true
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#ProductCondition",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#evolutionOfSelfDischarge",
+      "label": "properties",
+      "optional": true
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#ProductCondition",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#currentSelfDischargingRate",
+      "label": "properties",
+      "optional": true
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#ProductCondition",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#remainingRoundTripEnergyEfficiency",
+      "label": "properties",
+      "optional": true
+    },
+    {
+      "source": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#ProductCondition",
+      "target": "urn:samm:io.admin-shell.idta.batterypass.product_condition:1.0.3#stateOfCharge",
       "label": "properties",
       "optional": false
     }

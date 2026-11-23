@@ -828,15 +828,15 @@
       "version": "1.0.0",
       "family": "SAMM",
       "source": "idta",
-      "status": "release",
-      "total": 7,
+      "status": "invalidated",
+      "total": 6,
       "issues": {
         "outdated_dependency": {
           "count": 4,
           "detail": [
             {
               "target": "carbon_footprint@1.0.0",
-              "latest_release": "carbon_footprint@1.0.1"
+              "latest_release": "carbon_footprint@1.0.2"
             },
             {
               "target": "contact_information@1.0.0",
@@ -865,14 +865,6 @@
             }
           ]
         },
-        "older_release_exists": {
-          "count": 1,
-          "detail": [
-            {
-              "latest_release": "batterypass.carbon_footprint@1.0.1"
-            }
-          ]
-        },
         "missing_release_notes": {
           "count": 1,
           "detail": [
@@ -886,7 +878,7 @@
       "version": "1.0.1",
       "family": "SAMM",
       "source": "idta",
-      "status": "release",
+      "status": "invalidated",
       "total": 6,
       "issues": {
         "outdated_dependency": {
@@ -894,7 +886,7 @@
           "detail": [
             {
               "target": "carbon_footprint@1.0.0",
-              "latest_release": "carbon_footprint@1.0.1"
+              "latest_release": "carbon_footprint@1.0.2"
             },
             {
               "target": "contact_information@1.0.0",
@@ -931,13 +923,51 @@
         }
       }
     },
+    "batterypass.carbon_footprint@1.0.2": {
+      "name": "batterypass.carbon_footprint",
+      "version": "1.0.2",
+      "family": "SAMM",
+      "source": "idta",
+      "status": "release",
+      "total": 3,
+      "issues": {
+        "outdated_dependency": {
+          "count": 1,
+          "detail": [
+            {
+              "target": "pcf@8.0.0",
+              "latest_release": "pcf@10.0.0"
+            }
+          ]
+        },
+        "deprecated_dep": {
+          "count": 1,
+          "detail": [
+            {
+              "target": "shared.uuid@2.0.0",
+              "path": [
+                "batterypass.carbon_footprint@1.0.2",
+                "pcf@8.0.0",
+                "shared.uuid@2.0.0"
+              ]
+            }
+          ]
+        },
+        "missing_release_notes": {
+          "count": 1,
+          "detail": [
+            "data/smt-semantic-models/io.admin-shell.idta.batterypass.carbon_footprint/RELEASE_NOTES.md"
+          ]
+        }
+      }
+    },
     "batterypass.circularity@1.0.0": {
       "name": "batterypass.circularity",
       "version": "1.0.0",
       "family": "SAMM",
       "source": "idta",
-      "status": "release",
-      "total": 8,
+      "status": "invalidated",
+      "total": 7,
       "issues": {
         "outdated_dependency": {
           "count": 3,
@@ -953,14 +983,6 @@
             {
               "target": "shared@3.1.0",
               "latest_release": "shared@3.1.1"
-            }
-          ]
-        },
-        "older_release_exists": {
-          "count": 1,
-          "detail": [
-            {
-              "latest_release": "batterypass.circularity@1.0.1"
             }
           ]
         },
@@ -1059,8 +1081,21 @@
       "family": "SAMM",
       "source": "catenax",
       "status": "release",
-      "total": 2,
+      "total": 4,
       "issues": {
+        "outdated_dependency": {
+          "count": 2,
+          "detail": [
+            {
+              "target": "batterypass.carbon_footprint@1.0.1",
+              "latest_release": "batterypass.carbon_footprint@1.0.2"
+            },
+            {
+              "target": "carbon_footprint@1.0.1",
+              "latest_release": "carbon_footprint@1.0.2"
+            }
+          ]
+        },
         "deprecated_dep": {
           "count": 1,
           "detail": [
@@ -1141,8 +1176,17 @@
       "family": "SAMM",
       "source": "catenax",
       "status": "release",
-      "total": 1,
+      "total": 2,
       "issues": {
+        "outdated_dependency": {
+          "count": 1,
+          "detail": [
+            {
+              "target": "batterypass.material_composition@1.0.2",
+              "latest_release": "batterypass.material_composition@1.0.3"
+            }
+          ]
+        },
         "missing_release_date": {
           "count": 1,
           "detail": [
@@ -1172,8 +1216,8 @@
       "version": "1.0.0",
       "family": "SAMM",
       "source": "idta",
-      "status": "release",
-      "total": 9,
+      "status": "invalidated",
+      "total": 8,
       "issues": {
         "outdated_dependency": {
           "count": 3,
@@ -1189,14 +1233,6 @@
             {
               "target": "shared@3.1.0",
               "latest_release": "shared@3.1.1"
-            }
-          ]
-        },
-        "older_release_exists": {
-          "count": 1,
-          "detail": [
-            {
-              "latest_release": "batterypass.digital_nameplate@1.0.1"
             }
           ]
         },
@@ -1428,17 +1464,9 @@
       "version": "1.0.1",
       "family": "SAMM",
       "source": "idta",
-      "status": "release",
-      "total": 6,
+      "status": "invalidated",
+      "total": 5,
       "issues": {
-        "older_release_exists": {
-          "count": 1,
-          "detail": [
-            {
-              "latest_release": "batterypass.material_composition@1.0.2"
-            }
-          ]
-        },
         "orphan_isolated": {
           "count": 1,
           "detail": [
@@ -1486,6 +1514,58 @@
     "batterypass.material_composition@1.0.2": {
       "name": "batterypass.material_composition",
       "version": "1.0.2",
+      "family": "SAMM",
+      "source": "idta",
+      "status": "invalidated",
+      "total": 5,
+      "issues": {
+        "orphan_isolated": {
+          "count": 1,
+          "detail": [
+            {
+              "name": "CASNumberConstraint",
+              "kind": "Characteristic",
+              "file": "MaterialComposition"
+            }
+          ]
+        },
+        "orphan_unreachable": {
+          "count": 1,
+          "detail": [
+            {
+              "name": "CASNumberConstraint",
+              "kind": "Characteristic",
+              "file": "MaterialComposition"
+            }
+          ]
+        },
+        "key_element_missing_description": {
+          "count": 1,
+          "detail": [
+            {
+              "name": "componentName",
+              "kind": "Property",
+              "file": "MaterialComposition"
+            }
+          ]
+        },
+        "missing_release_notes": {
+          "count": 1,
+          "detail": [
+            "data/smt-semantic-models/io.admin-shell.idta.batterypass.material_composition/RELEASE_NOTES.md"
+          ]
+        },
+        "missing_gen_docs": {
+          "count": 1,
+          "detail": [
+            "MaterialComposition"
+          ]
+        }
+      }
+    },
+    "batterypass.material_composition@1.0.3": {
+      "name": "batterypass.material_composition",
+      "version": "1.0.3",
       "family": "SAMM",
       "source": "idta",
       "status": "release",
@@ -2034,8 +2114,8 @@
       "version": "1.0.2",
       "family": "SAMM",
       "source": "idta",
-      "status": "release",
-      "total": 79,
+      "status": "invalidated",
+      "total": 78,
       "issues": {
         "outdated_dependency": {
           "count": 3,
@@ -2051,14 +2131,6 @@
             {
               "target": "shared@3.1.0",
               "latest_release": "shared@3.1.1"
-            }
-          ]
-        },
-        "older_release_exists": {
-          "count": 1,
-          "detail": [
-            {
-              "latest_release": "batterypass.product_condition@1.0.3"
             }
           ]
         },
@@ -2462,94 +2534,11 @@
       "family": "SAMM",
       "source": "idta",
       "status": "release",
-      "total": 77,
+      "total": 8,
       "issues": {
-        "outdated_dependency": {
-          "count": 2,
-          "detail": [
-            {
-              "target": "batterypass.product_condition@1.0.0",
-              "latest_release": "batterypass.product_condition@1.0.3"
-            },
-            {
-              "target": "handover_documentation@2.0.0",
-              "latest_release": "handover_documentation@2.0.1"
-            }
-          ]
-        },
         "orphan_unreachable": {
-          "count": 61,
+          "count": 5,
           "detail": [
-            {
-              "name": "energyThroughput",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "energyThroughputValue",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "capacityThroughput",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "capacityThroughputValue",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "stateOfCertifiedEnergy",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "stateOfCertifiedEnergyValue",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "remainingEnergy",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "remainingEnergyValue",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "remainingCapacity",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "remainingCapacityValue",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "negativeEvents",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "negativeEventValue",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "remainingPowerCapability",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "remainingPowerCapabilityValue",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
             {
               "name": "atSoC",
               "kind": "Property",
@@ -2561,193 +2550,8 @@
               "file": "ProductCondition"
             },
             {
-              "name": "rPCLastUpdated",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "evolutionOfSelfDischarge",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "evolutionOfSelfDischargeValue",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "currentSelfDischargingRate",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "currentSelfDischargingRateValue",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "stateOfCharge",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "stateOfChargeValue",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "remainingRoundTripEnergyEfficiency",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "remainingRoundTripEnergyEfficiencyValue",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "EnergyThroughput",
-              "kind": "Characteristic",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "CapacityThroughput",
-              "kind": "Characteristic",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "StateOfCertifiedEnergy",
-              "kind": "Characteristic",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "RemainingEnergy",
-              "kind": "Characteristic",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "RemainingCapacity",
-              "kind": "Characteristic",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "RemainingPowerCapability",
-              "kind": "Characteristic",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "RemainingPowerCapabilityValue",
-              "kind": "Characteristic",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "EvolutionOfSelfDischarge",
-              "kind": "Characteristic",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "CurrentSelfDischargingRate",
-              "kind": "Characteristic",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "StateOfCharge",
-              "kind": "Characteristic",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "RemainingRoundTripEnergyEfficiency",
-              "kind": "Characteristic",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "EnergyThroughputEntity",
-              "kind": "Entity",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "CapacityThroughputEntity",
-              "kind": "Entity",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "StateOfCertifiedEnergyEntity",
-              "kind": "Entity",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "RemainingEnergyEntity",
-              "kind": "Entity",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "RemainingCapacityEntity",
-              "kind": "Entity",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "NegativeEvent",
-              "kind": "Entity",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "RemainingPowerCapabilityEntity",
-              "kind": "Entity",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "RemainingPowerCapabilityDynamicAt",
-              "kind": "Entity",
-              "file": "ProductCondition"
-            },
-            {
               "name": "PowerCapabilityAtEntity",
               "kind": "Entity",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "EvolutionOfSelfDischargeEntity",
-              "kind": "Entity",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "CurrentSelfDischargingRateEntity",
-              "kind": "Entity",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "StateOfChargeEntity",
-              "kind": "Entity",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "RemainingRoundTripEnergyEfficiencyEntity",
-              "kind": "Entity",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "EnergyThroughputValue",
-              "kind": "Characteristic",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "CapacityThroughputValue",
-              "kind": "Characteristic",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "StateOfCertifiedEnergyValue",
-              "kind": "Characteristic",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "UBERemainingValue",
-              "kind": "Characteristic",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "RemainingCapacityValue",
-              "kind": "Characteristic",
               "file": "ProductCondition"
             },
             {
@@ -2759,31 +2563,6 @@
               "name": "PowerCapabilityAtSoc",
               "kind": "Characteristic",
               "file": "ProductCondition"
-            },
-            {
-              "name": "EvolutionOfSelfDischargeEntityValue",
-              "kind": "Characteristic",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "CurrentSelfDischargingRateValue",
-              "kind": "Characteristic",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "StateOfChargeValue",
-              "kind": "Characteristic",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "RemainingRoundTripEnergyEfficiencyValue",
-              "kind": "Characteristic",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "NegativeEvents",
-              "kind": "Characteristic",
-              "file": "ProductCondition"
             }
           ]
         },
@@ -2792,66 +2571,6 @@
           "detail": [
             {
               "name": "capacityThroughput",
-              "kind": "Property",
-              "file": "ProductCondition"
-            }
-          ]
-        },
-        "unused_property": {
-          "count": 11,
-          "detail": [
-            {
-              "name": "energyThroughput",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "capacityThroughput",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "stateOfCertifiedEnergy",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "remainingEnergy",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "remainingCapacity",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "negativeEvents",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "remainingPowerCapability",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "evolutionOfSelfDischarge",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "currentSelfDischargingRate",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "stateOfCharge",
-              "kind": "Property",
-              "file": "ProductCondition"
-            },
-            {
-              "name": "remainingRoundTripEnergyEfficiency",
               "kind": "Property",
               "file": "ProductCondition"
             }
@@ -3008,7 +2727,7 @@
       "version": "1.0.2",
       "family": "SAMM",
       "source": "idta",
-      "status": "released",
+      "status": "invalidated",
       "total": 9,
       "issues": {
         "unresolved_dep": {
@@ -3072,6 +2791,64 @@
     "batterypass.technical_data@1.0.3": {
       "name": "batterypass.technical_data",
       "version": "1.0.3",
+      "family": "SAMM",
+      "source": "idta",
+      "status": "invalidated",
+      "total": 7,
+      "issues": {
+        "unresolved_dep": {
+          "count": 2,
+          "detail": [
+            "GeneralProductInformation@1.2.0",
+            "Performance@1.2.1"
+          ]
+        },
+        "outdated_dependency": {
+          "count": 1,
+          "detail": [
+            {
+              "target": "digital_nameplate@3.0.0",
+              "latest_release": "digital_nameplate@3.0.1"
+            }
+          ]
+        },
+        "key_element_missing_preferred_name": {
+          "count": 1,
+          "detail": [
+            {
+              "name": "powerFade",
+              "kind": "Property",
+              "file": "TechnicalData"
+            }
+          ]
+        },
+        "bad_naming_type": {
+          "count": 1,
+          "detail": [
+            {
+              "name": "energyRoundTripEfficiencyFadeValue",
+              "kind": "Characteristic",
+              "file": "TechnicalData"
+            }
+          ]
+        },
+        "missing_release_notes": {
+          "count": 1,
+          "detail": [
+            "data/smt-semantic-models/io.admin-shell.idta.batterypass.technical_data/RELEASE_NOTES.md"
+          ]
+        },
+        "missing_gen_docs": {
+          "count": 1,
+          "detail": [
+            "TechnicalData"
+          ]
+        }
+      }
+    },
+    "batterypass.technical_data@1.0.4": {
+      "name": "batterypass.technical_data",
+      "version": "1.0.4",
       "family": "SAMM",
       "source": "idta",
       "status": "released",
@@ -3396,8 +3173,8 @@
       "version": "1.0.0",
       "family": "SAMM",
       "source": "idta",
-      "status": "release",
-      "total": 7,
+      "status": "invalidated",
+      "total": 6,
       "issues": {
         "outdated_dependency": {
           "count": 3,
@@ -3429,14 +3206,6 @@
             }
           ]
         },
-        "older_release_exists": {
-          "count": 1,
-          "detail": [
-            {
-              "latest_release": "carbon_footprint@1.0.1"
-            }
-          ]
-        },
         "missing_release_notes": {
           "count": 1,
           "detail": [
@@ -3456,7 +3225,7 @@
       "version": "1.0.1",
       "family": "SAMM",
       "source": "idta",
-      "status": "release",
+      "status": "invalidated",
       "total": 4,
       "issues": {
         "outdated_dependency": {
@@ -3478,6 +3247,140 @@
                 "pcf@8.0.0",
                 "shared.uuid@2.0.0"
               ]
+            }
+          ]
+        },
+        "missing_release_notes": {
+          "count": 1,
+          "detail": [
+            "data/smt-semantic-models/io.admin-shell.idta.carbon_footprint/RELEASE_NOTES.md"
+          ]
+        },
+        "missing_gen_docs": {
+          "count": 1,
+          "detail": [
+            "CarbonFootprints_shared"
+          ]
+        }
+      }
+    },
+    "carbon_footprint@1.0.2": {
+      "name": "carbon_footprint",
+      "version": "1.0.2",
+      "family": "SAMM",
+      "source": "idta",
+      "status": "release",
+      "total": 20,
+      "issues": {
+        "outdated_dependency": {
+          "count": 1,
+          "detail": [
+            {
+              "target": "pcf@8.0.0",
+              "latest_release": "pcf@10.0.0"
+            }
+          ]
+        },
+        "deprecated_dep": {
+          "count": 1,
+          "detail": [
+            {
+              "target": "shared.uuid@2.0.0",
+              "path": [
+                "carbon_footprint@1.0.2",
+                "pcf@8.0.0",
+                "shared.uuid@2.0.0"
+              ]
+            }
+          ]
+        },
+        "orphan_unreachable": {
+          "count": 13,
+          "detail": [
+            {
+              "name": "productOrSectorSpecificPcfCalculationMethods",
+              "kind": "Property",
+              "file": "CarbonFootprint"
+            },
+            {
+              "name": "productOrSectorSpecificRule",
+              "kind": "Property",
+              "file": "CarbonFootprint"
+            },
+            {
+              "name": "externalPcfApi",
+              "kind": "Property",
+              "file": "CarbonFootprint"
+            },
+            {
+              "name": "pcfApiEndpoint",
+              "kind": "Property",
+              "file": "CarbonFootprint"
+            },
+            {
+              "name": "pcfApiQuery",
+              "kind": "Property",
+              "file": "CarbonFootprint"
+            },
+            {
+              "name": "pcfRuleOperator",
+              "kind": "Property",
+              "file": "CarbonFootprint"
+            },
+            {
+              "name": "pcfRuleName",
+              "kind": "Property",
+              "file": "CarbonFootprint"
+            },
+            {
+              "name": "pcfRuleVersion",
+              "kind": "Property",
+              "file": "CarbonFootprint"
+            },
+            {
+              "name": "pcfRuleOnlineReference",
+              "kind": "Property",
+              "file": "CarbonFootprint"
+            },
+            {
+              "name": "ProductOrSectorSpecificRuleCharacteristic",
+              "kind": "Characteristic",
+              "file": "CarbonFootprint"
+            },
+            {
+              "name": "ProductOrSectorSpecificRuleEntity",
+              "kind": "Entity",
+              "file": "CarbonFootprint"
+            },
+            {
+              "name": "ExternalPcfApiEntity",
+              "kind": "Entity",
+              "file": "CarbonFootprint"
+            },
+            {
+              "name": "ExternalPcfApiCharacteristic",
+              "kind": "Characteristic",
+              "file": "CarbonFootprint"
+            }
+          ]
+        },
+        "unused_property": {
+          "count": 3,
+          "detail": [
+            {
+              "name": "productOrSectorSpecificPcfCalculationMethods",
+              "kind": "Property",
+              "file": "CarbonFootprint"
+            },
+            {
+              "name": "productOrSectorSpecificRule",
+              "kind": "Property",
+              "file": "CarbonFootprint"
+            },
+            {
+              "name": "externalPcfApi",
+              "kind": "Property",
+              "file": "CarbonFootprint"
             }
           ]
         },
@@ -3855,8 +3758,8 @@
       "version": "1.0.0",
       "family": "SAMM",
       "source": "idta",
-      "status": "release",
-      "total": 22,
+      "status": "invalidated",
+      "total": 21,
       "issues": {
         "outdated_dependency": {
           "count": 1,
@@ -3864,14 +3767,6 @@
             {
               "target": "shared@3.1.0",
               "latest_release": "shared@3.1.1"
-            }
-          ]
-        },
-        "older_release_exists": {
-          "count": 1,
-          "detail": [
-            {
-              "latest_release": "contact_information@1.0.1"
             }
           ]
         },
@@ -4700,8 +4595,8 @@
       "version": "3.0.0",
       "family": "SAMM",
       "source": "idta",
-      "status": "release",
-      "total": 5,
+      "status": "invalidated",
+      "total": 4,
       "issues": {
         "outdated_dependency": {
           "count": 2,
@@ -4713,14 +4608,6 @@
             {
               "target": "shared@3.1.0",
               "latest_release": "shared@3.1.1"
-            }
-          ]
-        },
-        "older_release_exists": {
-          "count": 1,
-          "detail": [
-            {
-              "latest_release": "digital_nameplate@3.0.1"
             }
           ]
         },
@@ -4765,17 +4652,9 @@
       "version": "1.0.0",
       "family": "SAMM",
       "source": "idta",
-      "status": "release",
-      "total": 3,
+      "status": "invalidated",
+      "total": 2,
       "issues": {
-        "older_release_exists": {
-          "count": 1,
-          "detail": [
-            {
-              "latest_release": "dpp.dpp_metadata@1.0.1"
-            }
-          ]
-        },
         "meta_model_drift": {
           "count": 1,
           "detail": [
@@ -7235,8 +7114,8 @@
       "version": "2.0.0",
       "family": "SAMM",
       "source": "idta",
-      "status": "release",
-      "total": 9,
+      "status": "invalidated",
+      "total": 8,
       "issues": {
         "unresolved_dep": {
           "count": 1,
@@ -7254,14 +7133,6 @@
             {
               "target": "shared@3.1.0",
               "latest_release": "shared@3.1.1"
-            }
-          ]
-        },
-        "older_release_exists": {
-          "count": 1,
-          "detail": [
-            {
-              "latest_release": "generic.technical_data@2.0.1"
             }
           ]
         },
@@ -7423,8 +7294,8 @@
       "version": "2.0.0",
       "family": "SAMM",
       "source": "idta",
-      "status": "release",
-      "total": 8,
+      "status": "invalidated",
+      "total": 7,
       "issues": {
         "outdated_dependency": {
           "count": 1,
@@ -7432,14 +7303,6 @@
             {
               "target": "shared@3.1.0",
               "latest_release": "shared@3.1.1"
-            }
-          ]
-        },
-        "older_release_exists": {
-          "count": 1,
-          "detail": [
-            {
-              "latest_release": "handover_documentation@2.0.1"
             }
           ]
         },
@@ -14451,17 +14314,9 @@
       "version": "3.1.0",
       "family": "SAMM",
       "source": "idta",
-      "status": "release",
-      "total": 147,
+      "status": "invalidated",
+      "total": 146,
       "issues": {
-        "older_release_exists": {
-          "count": 1,
-          "detail": [
-            {
-              "latest_release": "shared@3.1.1"
-            }
-          ]
-        },
         "orphan_isolated": {
           "count": 6,
           "detail": [

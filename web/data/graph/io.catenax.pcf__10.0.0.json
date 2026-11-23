@@ -8,7 +8,7 @@
     "source": "catenax",
     "status": "release",
     "release_date": "26.09",
-    "release_notes": "# Changelog\n\nAll notable changes to this model will be documented in this file.\n\n## [10.0.0] - 26.09\n\n### Changed\n\n- `precedingPfIds` has been changed from an array of objects to an array of strings (compliant with PACT)\n- `freeAttributionInMassBalancing` was declared as an enum between `true`, `false` and `not applicable`, this has been changed to ´Boolean`\n- `DeclaredUnitOfMeasurementCharacteristic` had seperate values (\"megabit\" \"second\"), this has been corrected to (\"megabit second\")\n- `crossSectoralStandards` has been changed from an open list to a closed list with clearly defined values\n- `freeAttributionInMassBalancing` and `massBalancingCertificateScheme` have been changed from mandatory to optional with a clearly defined rule, when they are mandatory\n\n## [9.0.0] - 25.09\n\n### Changed\n\nHierarchy of the data structure has been deepened and given more meaning by adding nodes (otherwise no change in content):\n\n- scopeOfPcfForm\n  - companyAndProductInformation\n    - companyInformation\n    - productInformation\n  - pcfAssessmentAndMethodology\n    - pcfAssessmentInformation\n      - idAndVersion\n      - boundarySpecifications\n      - technology\n      - geography\n      - time\n    - pcfMethodology\n      - standards\n      - gwpCharacterizationFactorDetails\n      - allocationInForegroundOwnProcesses\n      - massBalancingInformation\n    - dataSourcesAndQuality\n    - verificationAndCeritificationShares\n  - general\n  - productLifeCycleStagesAndEmissions\n    - productionStage\n    - packaging\n    - distributionStage\n  - carbonContent\n  - attestationOfConformance\n\n## [8.0.0] - 2025-07-18\n\n### Added\n\n- PCF Verification & Certification v2 sections for verification shares and documentation of attestations\n- Prospective PCF\n- Mass balancing\n- New attributes added (where the Catena-X Rulebook v4 applies) Compliance requirements added\n- Emission categories for land management\n\n### Changed\n\n- Improved attribute descriptions (based on user feedback)\n- Technical field names and value lists aligned with PACT and TFS where applicable\n- CCS, CCU, Land Management excluded (not in Rulebook v4)\n\n## [7.0.0] - 2024-05-27\n\n### Changed\n\n- adapted as aligned with and specified by the Catena-X use case team\n- extended enumeration list of property \"crossSectoralStandard\" for compliance with the TfS (Together for Sustainability) standard\n- updated descriptions and examples for compliance with the PCF Rulebook v3 standard\n\n## [6.0.0] - 2024-02-26\n\n### Changed\n\n- adapted as aligned with and specified by the Catena-X use case team\n- updated descriptions and references in order to express semantic compatibilities with Catena-X Industry Core where applicable\n- updated reference to shared uuid from version 1.0.0 to 2.0.0\n- updated from SAMM 2.0.0 to SAMM 2.1.0\n- updated dates and organizations in header \n\n## [5.0.0] - 2023-12-11\n\n### Changed\n\n- adapted as aligned with and specified by the Catena-X use case team\n- changed descriptions (added comment for optional/ mandatory declarations)\n- changed some properties from optional to mandatory in order to comply with PCF Rulebook\n- added property \"distributionStageAircraftGhgEmissions\" \n\n## [4.0.1] - 2023-07-03\n\n### Changed\n\n- changed data type of property \"version\" from \"positiveInteger\" to \"nonNegativeInteger\"\n\n## [4.0.0] - 2023-05-31\n\n### Changed\n\n- updated for compatibility with specification WBCSD v2 and PCF Rulebook v2\n\n## [3.0.0] - 2023-04-24\n\n### Changed\n\n- new BAMM 2.0.0 version\n\n## [2.0.0] - 2022-08-24\n\n### Added\n\n- revised version of pcf model\n- alignment with WBCSD (world business council for sustainable development)\n\n### Changed\n\nn/a\n\n### Removed\n\n## [1.0.0]\n\n### Added\n\n- initial version of pcf (product carbon footprint) model\n\n### Changed\n\nn/a\n\n### Removed",
+    "release_notes": "# Changelog\n\nAll notable changes to this model will be documented in this file.\n\n## [10.0.0] - 26.09\n\n### Changed\n\n- `precedingPfIds` has been changed from an array of objects to an array of strings (compliant with PACT)\n- `freeAttributionInMassBalancing` was declared as an enum between `true`, `false` and `not applicable`, this has been changed to ´Boolean`\n- `DeclaredUnitOfMeasurementCharacteristic` had seperate values (\"megabit\" \"second\"), this has been corrected to (\"megabit second\")\n- `crossSectoralStandards` has been changed from an open list to a closed list with clearly defined values\n- `freeAttributionInMassBalancing` and `massBalancingCertificateScheme` have been changed from mandatory to optional with a clearly defined rule, when they are mandatory\n- Arrays of objects must no longer be empty (minItems: 1)\n\n## [9.0.0] - 25.09\n\n### Changed\n\nHierarchy of the data structure has been deepened and given more meaning by adding nodes (otherwise no change in content):\n\n- scopeOfPcfForm\n  - companyAndProductInformation\n    - companyInformation\n    - productInformation\n  - pcfAssessmentAndMethodology\n    - pcfAssessmentInformation\n      - idAndVersion\n      - boundarySpecifications\n      - technology\n      - geography\n      - time\n    - pcfMethodology\n      - standards\n      - gwpCharacterizationFactorDetails\n      - allocationInForegroundOwnProcesses\n      - massBalancingInformation\n    - dataSourcesAndQuality\n    - verificationAndCeritificationShares\n  - general\n  - productLifeCycleStagesAndEmissions\n    - productionStage\n    - packaging\n    - distributionStage\n  - carbonContent\n  - attestationOfConformance\n\n## [8.0.0] - 2025-07-18\n\n### Added\n\n- PCF Verification & Certification v2 sections for verification shares and documentation of attestations\n- Prospective PCF\n- Mass balancing\n- New attributes added (where the Catena-X Rulebook v4 applies) Compliance requirements added\n- Emission categories for land management\n\n### Changed\n\n- Improved attribute descriptions (based on user feedback)\n- Technical field names and value lists aligned with PACT and TFS where applicable\n- CCS, CCU, Land Management excluded (not in Rulebook v4)\n\n## [7.0.0] - 2024-05-27\n\n### Changed\n\n- adapted as aligned with and specified by the Catena-X use case team\n- extended enumeration list of property \"crossSectoralStandard\" for compliance with the TfS (Together for Sustainability) standard\n- updated descriptions and examples for compliance with the PCF Rulebook v3 standard\n\n## [6.0.0] - 2024-02-26\n\n### Changed\n\n- adapted as aligned with and specified by the Catena-X use case team\n- updated descriptions and references in order to express semantic compatibilities with Catena-X Industry Core where applicable\n- updated reference to shared uuid from version 1.0.0 to 2.0.0\n- updated from SAMM 2.0.0 to SAMM 2.1.0\n- updated dates and organizations in header \n\n## [5.0.0] - 2023-12-11\n\n### Changed\n\n- adapted as aligned with and specified by the Catena-X use case team\n- changed descriptions (added comment for optional/ mandatory declarations)\n- changed some properties from optional to mandatory in order to comply with PCF Rulebook\n- added property \"distributionStageAircraftGhgEmissions\" \n\n## [4.0.1] - 2023-07-03\n\n### Changed\n\n- changed data type of property \"version\" from \"positiveInteger\" to \"nonNegativeInteger\"\n\n## [4.0.0] - 2023-05-31\n\n### Changed\n\n- updated for compatibility with specification WBCSD v2 and PCF Rulebook v2\n\n## [3.0.0] - 2023-04-24\n\n### Changed\n\n- new BAMM 2.0.0 version\n\n## [2.0.0] - 2022-08-24\n\n### Added\n\n- revised version of pcf model\n- alignment with WBCSD (world business council for sustainable development)\n\n### Changed\n\nn/a\n\n### Removed\n\n## [1.0.0]\n\n### Added\n\n- initial version of pcf (product carbon footprint) model\n\n### Changed\n\nn/a\n\n### Removed",
     "dependencies": [
       {
         "name": "shared.uuid",
@@ -103,7 +103,7 @@
       "label": "companyInformation",
       "kind": "Property",
       "preferredName": "Company Information",
-      "description": "Connects CompanyAndProductInformationEntity with ProductInformation to link it with ProductInformationCollection, establishing the semantic relationship and context between both entities.\nProperty to collect all company information properties."
+      "description": "Connects CompanyAndProductInformationEntity with CompanyInformation to link it with CompanyInformationCollection, establishing the semantic relationship and context between both entities.\nProperty to collect all company information properties."
     },
     {
       "id": "urn:samm:io.catenax.pcf:10.0.0#productInformation",
@@ -357,7 +357,7 @@
       "id": "urn:samm:io.catenax.pcf:10.0.0#companyIds",
       "label": "companyIds",
       "kind": "Property",
-      "preferredName": "Company IDs",
+      "preferredName": "Company Identifier",
       "description": "Company identifier according to the sharing scheme you are reporting in. It is mandatory to provide the BPNL (Business Partner Number Legal; corresponding to the company name) according to Catena-X. Each value of this set is supposed to uniquely identify the PCF Data Owner and should be in the following format: E.g. urn:BPNL000000000DWF. Additionally it is recommended to enter the name of the main domain (e.g. company.com) as a second value."
     },
     {
@@ -429,7 +429,7 @@
       "label": "idAndVersion",
       "kind": "Property",
       "preferredName": "ID and Version",
-      "description": "Connects PCFAssessmentInformationEntity with IDAndVersion to link it with IDAndVersionCollection, establishing the semantic relationship and context between both entities.\nProperty to collect all id and version properties."
+      "description": "Connects PCFAssessmentInformationEntity with IDAndVersion to link it with IdAndVersionCollection, establishing the semantic relationship and context between both entities.\nProperty to collect all id and version properties."
     },
     {
       "id": "urn:samm:io.catenax.pcf:10.0.0#boundarySpecifications",
@@ -534,7 +534,7 @@
       "label": "gwpCharacterizationFactorDetails",
       "kind": "Property",
       "preferredName": "GWP Characterization Factor Details",
-      "description": "Connects PCFMethodologyEntity with GWPCharacterizationFactorDetails to link it with GWPCharacterizationFactorDetailsCollection, establishing the semantic relationship and context between both entities.\nProperty to collect all gwp characterization factor details properties."
+      "description": "Connects PCFMethodologyEntity with gwpCharacterizationFactorDetails to link it with gwpCharacterizationFactorDetailsCollection, establishing the semantic relationship and context between both entities.\nProperty to collect all gwp characterization factor details properties."
     },
     {
       "id": "urn:samm:io.catenax.pcf:10.0.0#allocationInForeground",
@@ -819,7 +819,7 @@
       "label": "status",
       "kind": "Property",
       "preferredName": "Status",
-      "description": "This is another technical parameter that ensures comparability (\"deprecated\" only used in PACT; and it may also be used in internal systems), but is not used in Catena-X. Therefore it must be set to the default value \"active\"."
+      "description": "This is another technical parameter that ensures comparability (\"deprecated\" only used in PACT; and it may also be used in internal systems), but is not used in Catena-X. Therefore it must be set to the default value \"Active\"."
     },
     {
       "id": "urn:samm:io.catenax.pcf:10.0.0#retroOrProspectivePcfType",
@@ -1104,8 +1104,8 @@
       "description": "Collection of Product Information properties."
     },
     {
-      "id": "urn:samm:io.catenax.pcf:10.0.0#PCFAssessmentInformationCollection",
-      "label": "PCFAssessmentInformationCollection",
+      "id": "urn:samm:io.catenax.pcf:10.0.0#PcfAssessmentInformationCollection",
+      "label": "PcfAssessmentInformationCollection",
       "kind": "Characteristic",
       "preferredName": "PCF Assessment Information Collection",
       "description": "Collection of PCF Assessment Information properties."
@@ -1125,8 +1125,8 @@
       "description": "Collection of Verification and Certification Shares properties."
     },
     {
-      "id": "urn:samm:io.catenax.pcf:10.0.0#PCFMethodologyCollection",
-      "label": "PCFMethodologyCollection",
+      "id": "urn:samm:io.catenax.pcf:10.0.0#PcfMethodologyCollection",
+      "label": "PcfMethodologyCollection",
       "kind": "Characteristic",
       "preferredName": "PCF Methodology Collection",
       "description": "Collection of PCF Methodology properties."
@@ -1160,8 +1160,8 @@
       "description": "Collection of Technology properties."
     },
     {
-      "id": "urn:samm:io.catenax.pcf:10.0.0#IDAndVersionCollection",
-      "label": "IDAndVersionCollection",
+      "id": "urn:samm:io.catenax.pcf:10.0.0#IdAndVersionCollection",
+      "label": "IdAndVersionCollection",
       "kind": "Characteristic",
       "preferredName": "ID and Version Collection",
       "description": "Collection of ID and Version properties."
@@ -1202,8 +1202,8 @@
       "description": "Collection of Standards properties."
     },
     {
-      "id": "urn:samm:io.catenax.pcf:10.0.0#GWPCharacterizationFactorDetailsCollection",
-      "label": "GWPCharacterizationFactorDetailsCollection",
+      "id": "urn:samm:io.catenax.pcf:10.0.0#GwpCharacterizationFactorDetailsCollection",
+      "label": "GwpCharacterizationFactorDetailsCollection",
       "kind": "Characteristic",
       "preferredName": "GWP Characterization Factor Details Collection",
       "description": "Collection of GWP Characterization Factor Details properties."
@@ -1279,8 +1279,8 @@
       "description": "Entity to group all product information properties."
     },
     {
-      "id": "urn:samm:io.catenax.pcf:10.0.0#PCFAssessmentInformationEntity",
-      "label": "PCFAssessmentInformationEntity",
+      "id": "urn:samm:io.catenax.pcf:10.0.0#PcfAssessmentInformationEntity",
+      "label": "PcfAssessmentInformationEntity",
       "kind": "Entity",
       "preferredName": "PCF Assessment Information Entity",
       "description": "Entity to group all pcf assessment information properties."
@@ -1300,8 +1300,8 @@
       "description": "Entity to group all verification and certification shares properties."
     },
     {
-      "id": "urn:samm:io.catenax.pcf:10.0.0#PCFMethodologyEntity",
-      "label": "PCFMethodologyEntity",
+      "id": "urn:samm:io.catenax.pcf:10.0.0#PcfMethodologyEntity",
+      "label": "PcfMethodologyEntity",
       "kind": "Entity",
       "preferredName": "PCF Methodology Entity",
       "description": "Entity to group all pcf methodology properties."
@@ -1377,8 +1377,8 @@
       "description": "Entity to group all standards properties."
     },
     {
-      "id": "urn:samm:io.catenax.pcf:10.0.0#GWPCharacterizationFactorDetailsEntity",
-      "label": "GWPCharacterizationFactorDetailsEntity",
+      "id": "urn:samm:io.catenax.pcf:10.0.0#GwpCharacterizationFactorDetailsEntity",
+      "label": "GwpCharacterizationFactorDetailsEntity",
       "kind": "Entity",
       "preferredName": "GWP Characterization Factor Details Entity",
       "description": "Entity to group all gwp characterization factor details properties."
@@ -1627,6 +1627,174 @@
       ]
     },
     {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#IdAndVersionTrait",
+      "label": "IdAndVersionTrait",
+      "kind": "Characteristic",
+      "preferredName": "id and version trait",
+      "description": "Trait to connect characteristic with constraints."
+    },
+    {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#BoundarySpecificationsTrait",
+      "label": "BoundarySpecificationsTrait",
+      "kind": "Characteristic",
+      "preferredName": "boundary specifications trait trait",
+      "description": "Trait to connect characteristic with constraints."
+    },
+    {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#TechnologyTrait",
+      "label": "TechnologyTrait",
+      "kind": "Characteristic",
+      "preferredName": "technology trait",
+      "description": "Trait to connect characteristic with constraints."
+    },
+    {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#GeographyTrait",
+      "label": "GeographyTrait",
+      "kind": "Characteristic",
+      "preferredName": "geography trait",
+      "description": "Trait to connect characteristic with constraints."
+    },
+    {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#TimeTrait",
+      "label": "TimeTrait",
+      "kind": "Characteristic",
+      "preferredName": "time trait",
+      "description": "Trait to connect characteristic with constraints."
+    },
+    {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#StandardsTrait",
+      "label": "StandardsTrait",
+      "kind": "Characteristic",
+      "preferredName": "standards trait",
+      "description": "Trait to connect characteristic with constraints."
+    },
+    {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#GwpCharacterizationFactorDetailsTrait",
+      "label": "GwpCharacterizationFactorDetailsTrait",
+      "kind": "Characteristic",
+      "preferredName": "gwp characterization factor details trait",
+      "description": "Trait to connect characteristic with constraints."
+    },
+    {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#AllocationInForegroundTrait",
+      "label": "AllocationInForegroundTrait",
+      "kind": "Characteristic",
+      "preferredName": "allocation in foreground trait",
+      "description": "Trait to connect characteristic with constraints."
+    },
+    {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#MassBalancingInformationTrait",
+      "label": "MassBalancingInformationTrait",
+      "kind": "Characteristic",
+      "preferredName": "mass balancing information trait",
+      "description": "Trait to connect characteristic with constraints."
+    },
+    {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#ScopeOfPcfFormTrait",
+      "label": "ScopeOfPcfFormTrait",
+      "kind": "Characteristic",
+      "preferredName": "scope of PCF form trait",
+      "description": "Trait to connect characteristic with constraints."
+    },
+    {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#CompanyAndProductInformationTrait",
+      "label": "CompanyAndProductInformationTrait",
+      "kind": "Characteristic",
+      "preferredName": "company and product information trait",
+      "description": "Trait to connect characteristic with constraints."
+    },
+    {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#PcfAssessmentAndMethodologyTrait",
+      "label": "PcfAssessmentAndMethodologyTrait",
+      "kind": "Characteristic",
+      "preferredName": "PCF assessment and methodology trait",
+      "description": "Trait to connect characteristic with constraints."
+    },
+    {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#ProductLifeCycleStagesAndEmissionsTrait",
+      "label": "ProductLifeCycleStagesAndEmissionsTrait",
+      "kind": "Characteristic",
+      "preferredName": "product lifecycle stages and emissions trait",
+      "description": "Trait to connect characteristic with constraints."
+    },
+    {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#CompanyInformationTrait",
+      "label": "CompanyInformationTrait",
+      "kind": "Characteristic",
+      "preferredName": "company information trait",
+      "description": "Trait to connect characteristic with constraints."
+    },
+    {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#ProductInformationTrait",
+      "label": "ProductInformationTrait",
+      "kind": "Characteristic",
+      "preferredName": "product information trait",
+      "description": "Trait to connect characteristic with constraints."
+    },
+    {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#PcfAssessmentInformationTrait",
+      "label": "PcfAssessmentInformationTrait",
+      "kind": "Characteristic",
+      "preferredName": "PCF assessment information trait",
+      "description": "Trait to connect characteristic with constraints."
+    },
+    {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#PcfMethodologyTrait",
+      "label": "PcfMethodologyTrait",
+      "kind": "Characteristic",
+      "preferredName": "PCF methodology trait",
+      "description": "Trait to connect characteristic with constraints."
+    },
+    {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#DataSourcesAndQualityTrait",
+      "label": "DataSourcesAndQualityTrait",
+      "kind": "Characteristic",
+      "preferredName": "data sources and quality trait",
+      "description": "Trait to connect characteristic with constraints."
+    },
+    {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#ProductionStageTrait",
+      "label": "ProductionStageTrait",
+      "kind": "Characteristic",
+      "preferredName": "data sources and quality trait",
+      "description": "Trait to connect characteristic with constraints."
+    },
+    {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#PackagingStageTrait",
+      "label": "PackagingStageTrait",
+      "kind": "Characteristic",
+      "preferredName": "data sources and quality trait",
+      "description": "Trait to connect characteristic with constraints."
+    },
+    {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#DistributionStageTrait",
+      "label": "DistributionStageTrait",
+      "kind": "Characteristic",
+      "preferredName": "data sources and quality trait",
+      "description": "Trait to connect characteristic with constraints."
+    },
+    {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#IdSetTrait",
+      "label": "IdSetTrait",
+      "kind": "Characteristic",
+      "preferredName": "data sources and quality trait",
+      "description": "Trait to connect characteristic with constraints."
+    },
+    {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#CrossSectoralStandardsTrait",
+      "label": "CrossSectoralStandardsTrait",
+      "kind": "Characteristic",
+      "preferredName": "data sources and quality trait",
+      "description": "Trait to connect characteristic with constraints."
+    },
+    {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#ProductOrSectorSpecificRulesTrait",
+      "label": "ProductOrSectorSpecificRulesTrait",
+      "kind": "Characteristic",
+      "preferredName": "data sources and quality trait",
+      "description": "Trait to connect characteristic with constraints."
+    },
+    {
       "id": "urn:samm:io.catenax.pcf:10.0.0#PositiveEmission",
       "label": "PositiveEmission",
       "kind": "Characteristic",
@@ -1818,6 +1986,21 @@
       ]
     },
     {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#CrossSectoralStandardSet",
+      "label": "CrossSectoralStandardSet",
+      "kind": "Characteristic",
+      "preferredName": "Cross Sectoral Standards Used Set",
+      "description": "Set of cross-sectoral standards. Each entry must be one of the allowed values.",
+      "external_refs": [
+        {
+          "predicate": "dataType",
+          "target_local": "string",
+          "target_model": "",
+          "target_source": "unknown"
+        }
+      ]
+    },
+    {
       "id": "urn:samm:io.catenax.pcf:10.0.0#ProductOrSectorSpecificRuleSet",
       "label": "ProductOrSectorSpecificRuleSet",
       "kind": "Characteristic",
@@ -1838,6 +2021,13 @@
       "kind": "Characteristic",
       "preferredName": "Non Empty String Constraint",
       "description": "Constraint for ensuring that a string has at least one character."
+    },
+    {
+      "id": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
+      "label": "MinLengthOneEntryConstraint",
+      "kind": "Characteristic",
+      "preferredName": "min length one entry constraint",
+      "description": "Assures that a Collection has at least one element."
     },
     {
       "id": "urn:samm:io.catenax.pcf:10.0.0#StrictlyPositiveDecimal",
@@ -1988,13 +2178,13 @@
       "source": "urn:samm:io.catenax.pcf:10.0.0#CompanyAndProductInformationEntity",
       "target": "urn:samm:io.catenax.pcf:10.0.0#companyInformation",
       "label": "properties",
-      "optional": true
+      "optional": false
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#CompanyAndProductInformationEntity",
       "target": "urn:samm:io.catenax.pcf:10.0.0#productInformation",
       "label": "properties",
-      "optional": true
+      "optional": false
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#pcfAssessmentAndMethodologyEntity",
@@ -2183,31 +2373,31 @@
       "optional": false
     },
     {
-      "source": "urn:samm:io.catenax.pcf:10.0.0#PCFAssessmentInformationEntity",
+      "source": "urn:samm:io.catenax.pcf:10.0.0#PcfAssessmentInformationEntity",
       "target": "urn:samm:io.catenax.pcf:10.0.0#idAndVersion",
       "label": "properties",
       "optional": false
     },
     {
-      "source": "urn:samm:io.catenax.pcf:10.0.0#PCFAssessmentInformationEntity",
+      "source": "urn:samm:io.catenax.pcf:10.0.0#PcfAssessmentInformationEntity",
       "target": "urn:samm:io.catenax.pcf:10.0.0#boundarySpecifications",
       "label": "properties",
       "optional": false
     },
     {
-      "source": "urn:samm:io.catenax.pcf:10.0.0#PCFAssessmentInformationEntity",
+      "source": "urn:samm:io.catenax.pcf:10.0.0#PcfAssessmentInformationEntity",
       "target": "urn:samm:io.catenax.pcf:10.0.0#technology",
       "label": "properties",
       "optional": false
     },
     {
-      "source": "urn:samm:io.catenax.pcf:10.0.0#PCFAssessmentInformationEntity",
+      "source": "urn:samm:io.catenax.pcf:10.0.0#PcfAssessmentInformationEntity",
       "target": "urn:samm:io.catenax.pcf:10.0.0#geography",
       "label": "properties",
       "optional": false
     },
     {
-      "source": "urn:samm:io.catenax.pcf:10.0.0#PCFAssessmentInformationEntity",
+      "source": "urn:samm:io.catenax.pcf:10.0.0#PcfAssessmentInformationEntity",
       "target": "urn:samm:io.catenax.pcf:10.0.0#time",
       "label": "properties",
       "optional": false
@@ -2267,25 +2457,25 @@
       "optional": true
     },
     {
-      "source": "urn:samm:io.catenax.pcf:10.0.0#PCFMethodologyEntity",
+      "source": "urn:samm:io.catenax.pcf:10.0.0#PcfMethodologyEntity",
       "target": "urn:samm:io.catenax.pcf:10.0.0#standards",
       "label": "properties",
       "optional": false
     },
     {
-      "source": "urn:samm:io.catenax.pcf:10.0.0#PCFMethodologyEntity",
+      "source": "urn:samm:io.catenax.pcf:10.0.0#PcfMethodologyEntity",
       "target": "urn:samm:io.catenax.pcf:10.0.0#gwpCharacterizationFactorDetails",
       "label": "properties",
       "optional": false
     },
     {
-      "source": "urn:samm:io.catenax.pcf:10.0.0#PCFMethodologyEntity",
+      "source": "urn:samm:io.catenax.pcf:10.0.0#PcfMethodologyEntity",
       "target": "urn:samm:io.catenax.pcf:10.0.0#allocationInForeground",
       "label": "properties",
       "optional": false
     },
     {
-      "source": "urn:samm:io.catenax.pcf:10.0.0#PCFMethodologyEntity",
+      "source": "urn:samm:io.catenax.pcf:10.0.0#PcfMethodologyEntity",
       "target": "urn:samm:io.catenax.pcf:10.0.0#massBalancingInformation",
       "label": "properties",
       "optional": false
@@ -2597,7 +2787,7 @@
       "optional": false
     },
     {
-      "source": "urn:samm:io.catenax.pcf:10.0.0#GWPCharacterizationFactorDetailsEntity",
+      "source": "urn:samm:io.catenax.pcf:10.0.0#GwpCharacterizationFactorDetailsEntity",
       "target": "urn:samm:io.catenax.pcf:10.0.0#ipccCharacterizationFactors",
       "label": "properties",
       "optional": false
@@ -2622,19 +2812,19 @@
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#scopeOfPcfForm",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#ScopeOfPCFFormCollection",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#ScopeOfPcfFormTrait",
       "label": "characteristic",
       "optional": false
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#companyAndProductInformation",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#CompanyAndProductInformationCollection",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#CompanyAndProductInformationTrait",
       "label": "characteristic",
       "optional": false
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#pcfAssessmentAndMethodology",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#pcfAssessmentAndMethodologyCollection",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#PcfAssessmentAndMethodologyTrait",
       "label": "characteristic",
       "optional": false
     },
@@ -2652,7 +2842,7 @@
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#productLifeCycleStagesAndEmissions",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#ProductLifeCycleStagesAndEmissionsCollection",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#ProductLifeCycleStagesAndEmissionsTrait",
       "label": "characteristic",
       "optional": false
     },
@@ -2670,25 +2860,25 @@
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#companyInformation",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#CompanyInformationCollection",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#CompanyInformationTrait",
       "label": "characteristic",
       "optional": false
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#productInformation",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#ProductInformationCollection",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#ProductInformationTrait",
       "label": "characteristic",
       "optional": false
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#pcfAssessmentInformation",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#PCFAssessmentInformationCollection",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#PcfAssessmentInformationTrait",
       "label": "characteristic",
       "optional": false
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#dataSourcesAndQuality",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#DataSourcesAndQualityCollection",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#DataSourcesAndQualityTrait",
       "label": "characteristic",
       "optional": false
     },
@@ -2700,7 +2890,7 @@
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#pcfMethodology",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#PCFMethodologyCollection",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#PcfMethodologyTrait",
       "label": "characteristic",
       "optional": false
     },
@@ -2850,19 +3040,19 @@
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#productionStage",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#ProductionStageCollection",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#ProductionStageTrait",
       "label": "characteristic",
       "optional": false
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#distributionStage",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#DistributionStageCollection",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#DistributionStageTrait",
       "label": "characteristic",
       "optional": false
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#packagingStage",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#PackagingStageCollection",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#PackagingStageTrait",
       "label": "characteristic",
       "optional": false
     },
@@ -2886,13 +3076,13 @@
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#companyIds",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#IdSet",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#IdSetTrait",
       "label": "characteristic",
       "optional": false
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#productIds",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#IdSet",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#IdSetTrait",
       "label": "characteristic",
       "optional": false
     },
@@ -2922,31 +3112,31 @@
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#technology",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#TechnologyCollection",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#TechnologyTrait",
       "label": "characteristic",
       "optional": false
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#idAndVersion",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#IDAndVersionCollection",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#IdAndVersionTrait",
       "label": "characteristic",
       "optional": false
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#boundarySpecifications",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#BoundarySpecificationsCollection",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#BoundarySpecificationsTrait",
       "label": "characteristic",
       "optional": false
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#geography",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#GeographyCollection",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#GeographyTrait",
       "label": "characteristic",
       "optional": false
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#time",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#TimeCollection",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#TimeTrait",
       "label": "characteristic",
       "optional": false
     },
@@ -3006,25 +3196,25 @@
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#massBalancingInformation",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#MassBalancingInformationCollection",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MassBalancingInformationTrait",
       "label": "characteristic",
       "optional": false
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#standards",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#StandardsCollection",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#StandardsTrait",
       "label": "characteristic",
       "optional": false
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#gwpCharacterizationFactorDetails",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#GWPCharacterizationFactorDetailsCollection",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#GwpCharacterizationFactorDetailsTrait",
       "label": "characteristic",
       "optional": false
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#allocationInForeground",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#AllocationInForegroundCollection",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#AllocationInForegroundTrait",
       "label": "characteristic",
       "optional": false
     },
@@ -3126,13 +3316,13 @@
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#crossSectoralStandards",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#CrossSectoralStandardCharacteristic",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#CrossSectoralStandardsTrait",
       "label": "characteristic",
       "optional": false
     },
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#productOrSectorSpecificRules",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#ProductOrSectorSpecificRuleSet",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#ProductOrSectorSpecificRulesTrait",
       "label": "characteristic",
       "optional": false
     },
@@ -3209,8 +3399,8 @@
       "optional": false
     },
     {
-      "source": "urn:samm:io.catenax.pcf:10.0.0#PCFAssessmentInformationCollection",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#PCFAssessmentInformationEntity",
+      "source": "urn:samm:io.catenax.pcf:10.0.0#PcfAssessmentInformationCollection",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#PcfAssessmentInformationEntity",
       "label": "dataType",
       "optional": false
     },
@@ -3227,8 +3417,8 @@
       "optional": false
     },
     {
-      "source": "urn:samm:io.catenax.pcf:10.0.0#PCFMethodologyCollection",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#PCFMethodologyEntity",
+      "source": "urn:samm:io.catenax.pcf:10.0.0#PcfMethodologyCollection",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#PcfMethodologyEntity",
       "label": "dataType",
       "optional": false
     },
@@ -3257,7 +3447,7 @@
       "optional": false
     },
     {
-      "source": "urn:samm:io.catenax.pcf:10.0.0#IDAndVersionCollection",
+      "source": "urn:samm:io.catenax.pcf:10.0.0#IdAndVersionCollection",
       "target": "urn:samm:io.catenax.pcf:10.0.0#IDAndVersionEntity",
       "label": "dataType",
       "optional": false
@@ -3293,8 +3483,8 @@
       "optional": false
     },
     {
-      "source": "urn:samm:io.catenax.pcf:10.0.0#GWPCharacterizationFactorDetailsCollection",
-      "target": "urn:samm:io.catenax.pcf:10.0.0#GWPCharacterizationFactorDetailsEntity",
+      "source": "urn:samm:io.catenax.pcf:10.0.0#GwpCharacterizationFactorDetailsCollection",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#GwpCharacterizationFactorDetailsEntity",
       "label": "dataType",
       "optional": false
     },
@@ -3350,6 +3540,156 @@
       "source": "urn:samm:io.catenax.pcf:10.0.0#ExemptedEmissionsPercentTrait",
       "target": "urn:samm:io.catenax.pcf:10.0.0#ExemptedEmissionsPercentCharacteristic",
       "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#IdAndVersionTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#IdAndVersionCollection",
+      "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#BoundarySpecificationsTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#BoundarySpecificationsCollection",
+      "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#TechnologyTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#TechnologyCollection",
+      "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#GeographyTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#GeographyCollection",
+      "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#TimeTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#TimeCollection",
+      "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#StandardsTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#StandardsCollection",
+      "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#GwpCharacterizationFactorDetailsTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#GwpCharacterizationFactorDetailsCollection",
+      "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#AllocationInForegroundTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#AllocationInForegroundCollection",
+      "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#MassBalancingInformationTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MassBalancingInformationCollection",
+      "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#ScopeOfPcfFormTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#ScopeOfPCFFormCollection",
+      "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#CompanyAndProductInformationTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#CompanyAndProductInformationCollection",
+      "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#PcfAssessmentAndMethodologyTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#pcfAssessmentAndMethodologyCollection",
+      "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#ProductLifeCycleStagesAndEmissionsTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#ProductLifeCycleStagesAndEmissionsCollection",
+      "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#CompanyInformationTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#CompanyInformationCollection",
+      "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#ProductInformationTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#ProductInformationCollection",
+      "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#PcfAssessmentInformationTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#PcfAssessmentInformationCollection",
+      "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#PcfMethodologyTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#PcfMethodologyCollection",
+      "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#DataSourcesAndQualityTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#DataSourcesAndQualityCollection",
+      "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#ProductionStageTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#ProductionStageCollection",
+      "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#PackagingStageTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#PackagingStageCollection",
+      "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#DistributionStageTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#DistributionStageCollection",
+      "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#IdSetTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#IdSet",
+      "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#CrossSectoralStandardsTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#CrossSectoralStandardSet",
+      "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#ProductOrSectorSpecificRulesTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#ProductOrSectorSpecificRuleSet",
+      "label": "baseCharacteristic",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#CrossSectoralStandardSet",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#CrossSectoralStandardCharacteristic",
+      "label": "elementCharacteristic",
       "optional": false
     },
     {
@@ -3415,6 +3755,150 @@
     {
       "source": "urn:samm:io.catenax.pcf:10.0.0#GeographyCountryTrait",
       "target": "urn:samm:io.catenax.pcf:10.0.0#GeographyCountryConstraint",
+      "label": "constraint",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#IdAndVersionTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
+      "label": "constraint",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#BoundarySpecificationsTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
+      "label": "constraint",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#TechnologyTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
+      "label": "constraint",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#GeographyTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
+      "label": "constraint",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#TimeTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
+      "label": "constraint",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#StandardsTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
+      "label": "constraint",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#GwpCharacterizationFactorDetailsTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
+      "label": "constraint",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#AllocationInForegroundTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
+      "label": "constraint",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#MassBalancingInformationTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
+      "label": "constraint",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#ScopeOfPcfFormTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
+      "label": "constraint",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#CompanyAndProductInformationTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
+      "label": "constraint",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#PcfAssessmentAndMethodologyTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
+      "label": "constraint",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#ProductLifeCycleStagesAndEmissionsTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
+      "label": "constraint",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#CompanyInformationTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
+      "label": "constraint",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#ProductInformationTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
+      "label": "constraint",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#PcfAssessmentInformationTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
+      "label": "constraint",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#PcfMethodologyTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
+      "label": "constraint",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#DataSourcesAndQualityTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
+      "label": "constraint",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#ProductionStageTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
+      "label": "constraint",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#PackagingStageTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
+      "label": "constraint",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#DistributionStageTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
+      "label": "constraint",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#IdSetTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
+      "label": "constraint",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#CrossSectoralStandardsTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
+      "label": "constraint",
+      "optional": false
+    },
+    {
+      "source": "urn:samm:io.catenax.pcf:10.0.0#ProductOrSectorSpecificRulesTrait",
+      "target": "urn:samm:io.catenax.pcf:10.0.0#MinLengthOneEntryConstraint",
       "label": "constraint",
       "optional": false
     }
