@@ -1,20 +1,6 @@
 {
-  "release": "Titan",
+  "release": "Neptune",
   "standards": {
-    "CX-0001": {
-      "title": "CX-0001 Participant Agent Registration v1.2.1",
-      "link": "https://catenax-ev.github.io/docs/standards/CX-0001-ParticipantAgentRegistration",
-      "normative": [],
-      "non_normative": [
-        "CX-0006",
-        "CX-0010",
-        "CX-0018"
-      ],
-      "deprecated_refs": [],
-      "deprecated_models": [],
-      "bamm_models": [],
-      "semantic_models": []
-    },
     "CX-0002": {
       "title": "CX-0002 Digital Twins in Catena-X v2.4.0",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0002-DigitalTwinsInCatenaX",
@@ -40,6 +26,7 @@
         "CX-0002"
       ],
       "non_normative": [
+        "CX-0001",
         "CX-0018"
       ],
       "deprecated_refs": [],
@@ -81,14 +68,16 @@
       ]
     },
     "CX-0006": {
-      "title": "CX-0006 Registration and Initial Onboarding V2.1.0",
+      "title": "CX-0006 Registration and Initial Onboarding V2.2.0",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0006-RegistrationAndInitialOnboarding",
       "normative": [
         "CX-0010",
         "CX-0050",
         "CX-0149"
       ],
-      "non_normative": [],
+      "non_normative": [
+        "CX-0009"
+      ],
       "deprecated_refs": [],
       "deprecated_models": [],
       "bamm_models": [],
@@ -119,11 +108,12 @@
       "semantic_models": []
     },
     "CX-0009": {
-      "title": "CX-0009 CX Registration API v2.0.0",
+      "title": "CX-0009 CX Registration API v2.1.0",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0009-CXRegistrationAPI",
       "normative": [],
       "non_normative": [
-        "CX-0006"
+        "CX-0006",
+        "CX-0010"
       ],
       "deprecated_refs": [],
       "deprecated_models": [],
@@ -131,11 +121,10 @@
       "semantic_models": []
     },
     "CX-0010": {
-      "title": "CX-0010 Business Partner Number v3.0.1",
+      "title": "CX-0010 Business Partner Number v3.2.0",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0010-BusinessPartnerNumber",
       "normative": [],
       "non_normative": [
-        "CX-0011",
         "CX-0012",
         "CX-0074",
         "CX-0076"
@@ -146,7 +135,7 @@
       "semantic_models": []
     },
     "CX-0012": {
-      "title": "CX-0012 Business Partner Data Pool API v5.1.1",
+      "title": "CX-0012 Business Partner Data Pool API v5.2.0",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0012-BusinessPartnerDataPoolAPI",
       "normative": [],
       "non_normative": [
@@ -162,10 +151,11 @@
       "semantic_models": []
     },
     "CX-0018": {
-      "title": "CX-0018 Dataspace Connectivity v.4.2",
+      "title": "CX-0018 Dataspace Connectivity v.4.3.0",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0018-DataspaceConnectivity",
       "normative": [],
       "non_normative": [
+        "CX-0002",
         "CX-0049",
         "CX-0050",
         "CX-0152"
@@ -231,23 +221,6 @@
       "bamm_models": [],
       "semantic_models": []
     },
-    "CX-0053": {
-      "title": "CX-0053 Discovery Finder and BPN Discovery Service APIs v1.1.1",
-      "link": "https://catenax-ev.github.io/docs/standards/CX-0053-BPNDiscoveryServiceAPIs",
-      "normative": [
-        "CX-0010"
-      ],
-      "non_normative": [
-        "CX-0001",
-        "CX-0002",
-        "CX-0012",
-        "CX-0018"
-      ],
-      "deprecated_refs": [],
-      "deprecated_models": [],
-      "bamm_models": [],
-      "semantic_models": []
-    },
     "CX-0054": {
       "title": "CX-0054 Application Service Release v1.0.1",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0054-ApplicationServiceRelease",
@@ -266,62 +239,8 @@
       "bamm_models": [],
       "semantic_models": []
     },
-    "CX-0055": {
-      "title": "CX-0055 Data Processing Patterns for IT System Integration v1.2.0",
-      "link": "https://catenax-ev.github.io/docs/standards/CX-0055-DataProcessingPatternsforITSystemIntegration",
-      "normative": [
-        "CX-0001",
-        "CX-0002",
-        "CX-0003",
-        "CX-0012",
-        "CX-0018",
-        "CX-0050",
-        "CX-0053",
-        "CX-0067",
-        "CX-0084"
-      ],
-      "non_normative": [],
-      "deprecated_refs": [],
-      "deprecated_models": [],
-      "bamm_models": [],
-      "semantic_models": []
-    },
-    "CX-0059": {
-      "title": "CX-0059 Use Case Behaviour Twin Endurance Predictor v2.0.1",
-      "link": "https://catenax-ev.github.io/docs/standards/CX-0059-UseCaseBehaviourTwinEndurancePredictor",
-      "normative": [
-        "CX-0018",
-        "CX-0023",
-        "CX-0067",
-        "CX-0084",
-        "CX-0152"
-      ],
-      "non_normative": [
-        "CX-0002",
-        "CX-0003",
-        "CX-0056",
-        "CX-0057",
-        "CX-0058",
-        "CX-0138"
-      ],
-      "deprecated_refs": [
-        "CX-0023",
-        "CX-0056",
-        "CX-0057",
-        "CX-0058"
-      ],
-      "deprecated_models": [],
-      "bamm_models": [
-        "classified_load_spectrum@1.0.0",
-        "rul@1.0.0"
-      ],
-      "semantic_models": [
-        "classified_load_spectrum@1.0.0",
-        "rul@1.0.0"
-      ]
-    },
     "CX-0067": {
-      "title": "CX-0067 Ontology Models to realize federated query in Catena-X v1.1.0",
+      "title": "CX-0067 Ontology Models to realize federated query in Catena-X v1.1.1",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0067-OntologyModelsToRealizeFederatedQueryInCatenaX",
       "normative": [],
       "non_normative": [
@@ -333,7 +252,7 @@
       "semantic_models": []
     },
     "CX-0074": {
-      "title": "CX-0074 Business Partner Gate API v4.1.1",
+      "title": "CX-0074 Business Partner Gate API v4.2.0",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0074-BusinessPartnerGateAPI",
       "normative": [],
       "non_normative": [
@@ -349,7 +268,7 @@
       "semantic_models": []
     },
     "CX-0076": {
-      "title": "CX-0076 - Golden Record End-to-End Requirements Standard v1.5.0",
+      "title": "CX-0076 - Golden Record End-to-End Requirements Standard v1.7.0",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0076-GoldenRecordEndtoEndRequirementsStandard",
       "normative": [
         "CX-0010",
@@ -362,73 +281,8 @@
       "bamm_models": [],
       "semantic_models": []
     },
-    "CX-0077": {
-      "title": "CX-0077 Data Quality Dashboard v1.2.2",
-      "link": "https://catenax-ev.github.io/docs/standards/CX-0077-DataQualityDashboard",
-      "normative": [],
-      "non_normative": [
-        "CX-0010",
-        "CX-0012",
-        "CX-0018",
-        "CX-0074",
-        "CX-0076",
-        "CX-0152"
-      ],
-      "deprecated_refs": [],
-      "deprecated_models": [],
-      "bamm_models": [],
-      "semantic_models": []
-    },
-    "CX-0078": {
-      "title": "CX-0078 Bank Data Verification Dashboard v1.2.2",
-      "link": "https://catenax-ev.github.io/docs/standards/CX-0078-BankDataVerificationDashboard",
-      "normative": [],
-      "non_normative": [
-        "CX-0010",
-        "CX-0012",
-        "CX-0018",
-        "CX-0074",
-        "CX-0152"
-      ],
-      "deprecated_refs": [],
-      "deprecated_models": [],
-      "bamm_models": [],
-      "semantic_models": []
-    },
-    "CX-0079": {
-      "title": "CX-0079 Natural Person Screening Dashboard v1.2.2",
-      "link": "https://catenax-ev.github.io/docs/standards/CX-0079-NaturalPersonScreeningDashboard",
-      "normative": [
-        "CX-0018"
-      ],
-      "non_normative": [
-        "CX-0010",
-        "CX-0012",
-        "CX-0074",
-        "CX-0152"
-      ],
-      "deprecated_refs": [],
-      "deprecated_models": [],
-      "bamm_models": [],
-      "semantic_models": []
-    },
-    "CX-0080": {
-      "title": "CX-0080 BPDM Fraud Prevention Service v1.1.1",
-      "link": "https://catenax-ev.github.io/docs/standards/CX-0080-BPDMFraudPreventionService",
-      "normative": [],
-      "non_normative": [
-        "CX-0012",
-        "CX-0018",
-        "CX-0074",
-        "CX-0152"
-      ],
-      "deprecated_refs": [],
-      "deprecated_models": [],
-      "bamm_models": [],
-      "semantic_models": []
-    },
     "CX-0081": {
-      "title": "CX-0081 Country Risk API v1.2.1",
+      "title": "CX-0081 Country Risk API v1.2.2",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0081-BPDMCountryRisk",
       "normative": [],
       "non_normative": [
@@ -442,7 +296,7 @@
       "semantic_models": []
     },
     "CX-0084": {
-      "title": "CX-0084 Federated Queries in Data Spaces v1.2.0",
+      "title": "CX-0084 Federated Queries in Data Spaces v1.2.1",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0084-FederatedQueriesInDataSpaces",
       "normative": [
         "CX-0018",
@@ -450,75 +304,6 @@
       ],
       "non_normative": [
         "CX-0059"
-      ],
-      "deprecated_refs": [],
-      "deprecated_models": [],
-      "bamm_models": [],
-      "semantic_models": []
-    },
-    "CX-0105": {
-      "title": "CX-0105 Asset Tracking Use Case v1.1.0",
-      "link": "https://catenax-ev.github.io/docs/standards/CX-0105-AssetTrackingUseCase",
-      "normative": [
-        "CX-0002",
-        "CX-0018",
-        "CX-0045",
-        "CX-0070",
-        "CX-0083",
-        "CX-0104",
-        "CX-0106"
-      ],
-      "non_normative": [
-        "CX-0003"
-      ],
-      "deprecated_refs": [
-        "CX-0070",
-        "CX-0083",
-        "CX-0104",
-        "CX-0106"
-      ],
-      "deprecated_models": [],
-      "bamm_models": [],
-      "semantic_models": [
-        "asset_tracker_links@2.0.0",
-        "iot_sensor_data@2.0.0",
-        "iot_sensor_device_definition@2.0.0"
-      ]
-    },
-    "CX-0115": {
-      "title": "CX-0115 Manufacturing Capability Exchange 1.0.1",
-      "link": "https://catenax-ev.github.io/docs/standards/CX-0115-ManufacturingCapabilityExchange",
-      "normative": [
-        "CX-0001",
-        "CX-0002",
-        "CX-0003",
-        "CX-0006",
-        "CX-0010",
-        "CX-0018",
-        "CX-0152"
-      ],
-      "non_normative": [
-        "CX-0052"
-      ],
-      "deprecated_refs": [
-        "CX-0052"
-      ],
-      "deprecated_models": [],
-      "bamm_models": [],
-      "semantic_models": [
-        "manufacturing_capability@3.1.0"
-      ]
-    },
-    "CX-0116": {
-      "title": "CX-0116 Sanction Party Watchlist Dashboard v1.2.2",
-      "link": "https://catenax-ev.github.io/docs/standards/CX-0116-SanctionWatchlistDashboard",
-      "normative": [],
-      "non_normative": [
-        "CX-0010",
-        "CX-0012",
-        "CX-0018",
-        "CX-0074",
-        "CX-0152"
       ],
       "deprecated_refs": [],
       "deprecated_models": [],
@@ -565,13 +350,10 @@
       ]
     },
     "CX-0123": {
-      "title": "CX-0123 Quality Use Case Standard v3.0.2",
+      "title": "CX-0123 Field Quality Standard v4.0.0",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0123-QualityUseCaseStandard",
       "normative": [
-        "CX-0001",
-        "CX-0003",
         "CX-0018",
-        "CX-0125",
         "CX-0152"
       ],
       "non_normative": [],
@@ -581,58 +363,24 @@
       "semantic_models": [
         "early_warning_notification@1.0.0",
         "failure_pattern@1.0.0",
-        "fleet.claim_data@2.0.0",
         "fleet.claim_data@3.0.0",
-        "fleet.diagnostic_data@2.0.0",
         "fleet.diagnostic_data@3.0.0",
-        "fleet.vehicles@3.0.0",
         "fleet.vehicles@4.0.0",
-        "manufactured_parts_quality_information@2.1.0",
         "manufactured_parts_quality_information@3.0.0",
-        "parts_analyses@3.0.0",
         "parts_analyses@4.0.0",
-        "quality_task@2.0.0",
         "quality_task@3.0.0",
-        "quality_task_attachment@2.0.0",
-        "report_8d@1.0.0",
+        "quality_task_attachment@3.0.0",
         "warranty_claim_request@1.0.0",
         "warranty_claim_request_verification@1.0.0"
       ]
     },
-    "CX-0125": {
-      "title": "CX-0125 Traceability Use Case v2.3.1",
-      "link": "https://catenax-ev.github.io/docs/standards/CX-0125-TraceabilityUseCase",
-      "normative": [
-        "CX-0001",
-        "CX-0002",
-        "CX-0003",
-        "CX-0018",
-        "CX-0127",
-        "CX-0152"
-      ],
-      "non_normative": [
-        "CX-0151"
-      ],
-      "deprecated_refs": [],
-      "deprecated_models": [],
-      "bamm_models": [],
-      "semantic_models": [
-        "certificate_of_analysis@2.0.0",
-        "special_characteristics@1.0.0",
-        "traction_battery_code@2.0.0",
-        "zero_km_failure@1.0.0"
-      ]
-    },
     "CX-0126": {
-      "title": "CX-0126 Industry Core: Part Type 2.1.1",
+      "title": "CX-0126 Industry Core: Part Type 3.0.1",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0126-IndustryCorePartType",
       "normative": [
-        "CX-0001",
         "CX-0002",
-        "CX-0003",
         "CX-0018",
         "CX-0045",
-        "CX-0053",
         "CX-0152"
       ],
       "non_normative": [],
@@ -643,24 +391,26 @@
       ],
       "bamm_models": [],
       "semantic_models": [
+        "industry_core.part_type@2.0.0",
+        "industry_core.single_level_bom_as_planned@4.0.0",
+        "industry_core.single_level_usage_as_planned@3.0.0",
         "part_type_information@1.0.0",
         "single_level_bom_as_planned@3.0.0",
         "single_level_usage_as_planned@2.0.0"
       ]
     },
     "CX-0127": {
-      "title": "CX-0127 Industry Core: Part Instance 2.0.2",
+      "title": "CX-0127 Industry Core: Part Instance 3.0.1",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0127-IndustryCorePartInstance",
       "normative": [
-        "CX-0001",
         "CX-0002",
-        "CX-0003",
         "CX-0018",
         "CX-0045",
-        "CX-0053",
         "CX-0152"
       ],
-      "non_normative": [],
+      "non_normative": [
+        "CX-0003"
+      ],
       "deprecated_refs": [],
       "deprecated_models": [
         "batch@3.0.0",
@@ -671,6 +421,11 @@
       "bamm_models": [],
       "semantic_models": [
         "batch@3.0.0",
+        "industry_core.batch@4.0.0",
+        "industry_core.just_in_sequence_part@4.0.0",
+        "industry_core.serial_part@4.0.0",
+        "industry_core.single_level_bom_as_built@4.0.0",
+        "industry_core.single_level_usage_as_built@4.0.0",
         "just_in_sequence_part@3.0.0",
         "serial_part@3.0.0",
         "single_level_bom_as_built@3.0.0",
@@ -678,10 +433,9 @@
       ]
     },
     "CX-0128": {
-      "title": "CX-0128 - Demand and Capacity Management Data Exchange v2.3.0",
+      "title": "CX-0128 - Demand and Capacity Management Data Exchange v2.3.2",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0128-DemandandCapacityManagementDataExchange",
       "normative": [
-        "CX-0001",
         "CX-0002",
         "CX-0003",
         "CX-0010",
@@ -702,29 +456,6 @@
         "week_based_capacity_group@2.0.0",
         "week_based_capacity_group@3.0.1",
         "week_based_material_demand@3.0.1"
-      ]
-    },
-    "CX-0129": {
-      "title": "CX-0129 Request for Quotation Exchange v2.0.1",
-      "link": "https://catenax-ev.github.io/docs/standards/CX-0129-RequestforQuotationExchange",
-      "normative": [
-        "CX-0001",
-        "CX-0003",
-        "CX-0006",
-        "CX-0010",
-        "CX-0018",
-        "CX-0115",
-        "CX-0142",
-        "CX-0152"
-      ],
-      "non_normative": [],
-      "deprecated_refs": [],
-      "deprecated_models": [],
-      "bamm_models": [],
-      "semantic_models": [
-        "request_for_quotation@3.0.0",
-        "shared.bill_of_process@1.1.0",
-        "shared.message_header@3.0.0"
       ]
     },
     "CX-0131": {
@@ -792,23 +523,6 @@
         "waste_certificate@1.0.0"
       ]
     },
-    "CX-0133": {
-      "title": "CX-0133 Online Control and Simulation 2.0.1",
-      "link": "https://catenax-ev.github.io/docs/standards/CX-0133-OnlineControlandSimulation",
-      "normative": [
-        "CX-0001",
-        "CX-0003",
-        "CX-0018",
-        "CX-0152"
-      ],
-      "non_normative": [],
-      "deprecated_refs": [],
-      "deprecated_models": [],
-      "bamm_models": [],
-      "semantic_models": [
-        "material_flow_scenario_request@2.0.0"
-      ]
-    },
     "CX-0135": {
       "title": "CX-0135 Business Partner Company Certificate Management v2.4.0",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0135-CompanyCertificateManagement",
@@ -830,110 +544,26 @@
       ]
     },
     "CX-0136": {
-      "title": "CX-0136 Use Case PCF 2.2.2",
+      "title": "CX-0136 Use Case PCF 3.0.0",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0136-UseCasePCF",
       "normative": [],
       "non_normative": [
-        "CX-0001",
         "CX-0002",
         "CX-0003",
         "CX-0018",
-        "CX-0053",
         "CX-0126",
-        "CX-0151",
         "CX-0152"
       ],
       "deprecated_refs": [],
-      "deprecated_models": [
-        "pcf@7.0.0"
-      ],
+      "deprecated_models": [],
       "bamm_models": [],
       "semantic_models": [
-        "pcf@7.0.0",
-        "pcf@8.0.0",
+        "pcf@10.0.0",
         "pcf@9.0.0"
       ]
     },
-    "CX-0138": {
-      "title": "CX-0138 Use Case Behaviour Twin Endurance Estimator v1.0.2",
-      "link": "https://catenax-ev.github.io/docs/standards/CX-0138-UseCaseBehaviourTwinEnduranceEstimator",
-      "normative": [
-        "CX-0003",
-        "CX-0018",
-        "CX-0023",
-        "CX-0152"
-      ],
-      "non_normative": [
-        "CX-0002",
-        "CX-0057",
-        "CX-0088",
-        "CX-0089",
-        "CX-0090"
-      ],
-      "deprecated_refs": [
-        "CX-0023",
-        "CX-0057",
-        "CX-0088",
-        "CX-0089",
-        "CX-0090"
-      ],
-      "deprecated_models": [],
-      "bamm_models": [
-        "classified_load_spectrum@1.0.0",
-        "rul@1.0.0",
-        "user_estimated_loading@1.0.0"
-      ],
-      "semantic_models": [
-        "classified_load_spectrum@1.0.0",
-        "rul@1.0.0",
-        "user_estimated_loading@1.0.0"
-      ]
-    },
-    "CX-0141": {
-      "title": "CX-0141 Use Case Behaviour Twin Health Indicator v1.0.1",
-      "link": "https://catenax-ev.github.io/docs/standards/CX-0141-HealthIndicatorUseCase",
-      "normative": [
-        "CX-0018",
-        "CX-0067",
-        "CX-0084",
-        "CX-0152"
-      ],
-      "non_normative": [],
-      "deprecated_refs": [],
-      "deprecated_models": [],
-      "bamm_models": [],
-      "semantic_models": []
-    },
-    "CX-0142": {
-      "title": "CX-0142 Shop Floor Information Service v1.0.1",
-      "link": "https://catenax-ev.github.io/docs/standards/CX-0142-ShopFloorInformationService",
-      "normative": [
-        "CX-0001",
-        "CX-0003",
-        "CX-0010",
-        "CX-0018",
-        "CX-0152"
-      ],
-      "non_normative": [
-        "CX-0068",
-        "CX-0069"
-      ],
-      "deprecated_refs": [
-        "CX-0068",
-        "CX-0069"
-      ],
-      "deprecated_models": [],
-      "bamm_models": [],
-      "semantic_models": [
-        "shared.shopfloor_information_types@2.0.0",
-        "shopfloor_information.get_production_forecast@2.0.0",
-        "shopfloor_information.get_production_tracking@1.0.0",
-        "shopfloor_information.provide_production_forecast@2.0.0",
-        "shopfloor_information.provide_production_tracking@1.0.0"
-      ]
-    },
     "CX-0143": {
-      "title": "Conformity Assessment Criteria (CaC) – CX-0143-UseCaseCircularEconomyDigitalProductPassportStandard",
+      "title": "CX-0143 Use Case Circular Economy - Digital Product Passport v1.5.0",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0143-UseCaseCircularEconomyDigitalProductPassportStandard",
       "normative": [],
       "non_normative": [
@@ -948,41 +578,29 @@
         "CX-0053",
         "CX-0126",
         "CX-0127",
-        "CX-0152"
+        "CX-0152",
+        "CX-0155",
+        "CX-0160"
       ],
       "deprecated_refs": [
         "CX-0014"
       ],
-      "deprecated_models": [
-        "transmission.transmission_pass@2.0.0"
-      ],
+      "deprecated_models": [],
       "bamm_models": [],
       "semantic_models": [
-        "battery.battery_pass@5.0.0",
-        "battery.battery_pass@6.1.0",
-        "generic.digital_product_passport@4.0.0",
         "generic.digital_product_passport@6.1.0",
-        "transmission.transmission_pass@2.0.0",
         "transmission.transmission_pass@3.1.0"
       ]
     },
     "CX-0144": {
-      "title": "CX-0144 ESS Use Case Standard 1.0.1",
+      "title": "CX-0144 ESS Use Case Standard 1.0.2",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0144-ESSUseCaseStandard",
       "normative": [
-        "CX-0001",
-        "CX-0003",
         "CX-0005",
-        "CX-0006",
         "CX-0010",
-        "CX-0014",
-        "CX-0015",
-        "CX-0016",
-        "CX-0017",
         "CX-0018",
         "CX-0049",
         "CX-0050",
-        "CX-0053",
         "CX-0067",
         "CX-0084",
         "CX-0152"
@@ -991,10 +609,6 @@
         "CX-0113"
       ],
       "deprecated_refs": [
-        "CX-0014",
-        "CX-0015",
-        "CX-0016",
-        "CX-0017",
         "CX-0113"
       ],
       "deprecated_models": [],
@@ -1006,34 +620,22 @@
       ]
     },
     "CX-0146": {
-      "title": "CX-0146 Supply Chain Disruption Notifications 2.0.1",
+      "title": "CX-0146 Supply Chain Disruption Notifications 3.0.1",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0146-SupplyChainDisruptionNotifications",
       "normative": [
-        "CX-0001",
         "CX-0002",
-        "CX-0003",
-        "CX-0006",
-        "CX-0010",
         "CX-0018",
         "CX-0126",
         "CX-0151",
         "CX-0152"
       ],
       "non_normative": [
-        "CX-0118",
-        "CX-0120",
-        "CX-0121",
-        "CX-0122",
+        "CX-0003",
+        "CX-0010",
         "CX-0128",
-        "CX-0145"
+        "CX-0157"
       ],
-      "deprecated_refs": [
-        "CX-0118",
-        "CX-0120",
-        "CX-0121",
-        "CX-0122",
-        "CX-0145"
-      ],
+      "deprecated_refs": [],
       "deprecated_models": [],
       "bamm_models": [],
       "semantic_models": [
@@ -1041,7 +643,7 @@
       ]
     },
     "CX-0149": {
-      "title": "CX-0149 Wallet Requirements v2.0.0",
+      "title": "CX-0149 Wallet Requirements v2.1.0",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0149-WalletRequirements",
       "normative": [],
       "non_normative": [
@@ -1052,27 +654,6 @@
       "deprecated_models": [],
       "bamm_models": [],
       "semantic_models": []
-    },
-    "CX-0150": {
-      "title": "CX-0150 Logistics Use Case v1.2.1",
-      "link": "https://catenax-ev.github.io/docs/standards/CX-0150-UseCaseLogistics",
-      "normative": [
-        "CX-0001",
-        "CX-0002",
-        "CX-0003",
-        "CX-0018",
-        "CX-0105",
-        "CX-0126",
-        "CX-0127",
-        "CX-0152"
-      ],
-      "non_normative": [],
-      "deprecated_refs": [],
-      "deprecated_models": [],
-      "bamm_models": [],
-      "semantic_models": [
-        "packing_list@1.0.0"
-      ]
     },
     "CX-0151": {
       "title": "CX-0151 Industry Core: Basics v.1.1.0",
@@ -1093,7 +674,7 @@
       ]
     },
     "CX-0152": {
-      "title": "CX-0152 Policy Constraints For Data Exchange v1.0.0",
+      "title": "CX-0152 Policy Constraints For Data Exchange v1.2.0",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0152-PolicyConstrainsForDataExchange",
       "normative": [],
       "non_normative": [
@@ -1124,20 +705,21 @@
       ]
     },
     "CX-0154": {
-      "title": "CX-0154 Digital Master Data v.1.0.1",
+      "title": "CX-0154 Digital Master Data v.1.1.1",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0154-MasterDataManagement",
       "normative": [
-        "CX-0001",
         "CX-0002",
         "CX-0003",
         "CX-0010",
         "CX-0018",
+        "CX-0126",
         "CX-0151",
         "CX-0152"
       ],
       "non_normative": [
-        "CX-0126",
-        "CX-0127"
+        "CX-0127",
+        "CX-0155",
+        "CX-0156"
       ],
       "deprecated_refs": [],
       "deprecated_models": [],
@@ -1149,25 +731,25 @@
       ]
     },
     "CX-0155": {
-      "title": "CX-0155 Requirements Engineering v.1.0.1",
+      "title": "CX-0155 Requirements Engineering v.1.1.0",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0155-RequirementsEngineering",
       "normative": [
-        "CX-0001",
         "CX-0002",
-        "CX-0003",
         "CX-0018",
         "CX-0126",
         "CX-0151",
         "CX-0152"
       ],
       "non_normative": [
-        "CX-0127"
+        "CX-0127",
+        "CX-0154",
+        "CX-0156"
       ],
       "deprecated_refs": [],
       "deprecated_models": [],
       "bamm_models": [],
       "semantic_models": [
-        "requirement@1.0.0"
+        "requirements@1.0.0"
       ]
     },
     "CX-0156": {
@@ -1194,18 +776,17 @@
       ]
     },
     "CX-0157": {
-      "title": "CX-0157 Predictive Unit Real-Time Information Service (PURIS)",
+      "title": "CX-0157 Predictive Unit Real-Time Information Service (PURIS) (1.1.0)",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0157-PURIS",
       "normative": [
-        "CX-0001",
         "CX-0002",
         "CX-0003",
         "CX-0006",
         "CX-0010",
         "CX-0018",
-        "CX-0053",
         "CX-0126",
-        "CX-0146"
+        "CX-0146",
+        "CX-0152"
       ],
       "non_normative": [
         "CX-0128"
@@ -1225,16 +806,15 @@
       "title": "CX-0158 Car SBOM v.1.0.0",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0158-CarSBOM",
       "normative": [
-        "CX-0001",
         "CX-0002",
-        "CX-0003",
-        "CX-0010",
         "CX-0018",
-        "CX-0125",
         "CX-0126",
-        "CX-0151"
+        "CX-0151",
+        "CX-0152"
       ],
-      "non_normative": [],
+      "non_normative": [
+        "CX-0125"
+      ],
       "deprecated_refs": [],
       "deprecated_models": [],
       "bamm_models": [],
@@ -1243,10 +823,9 @@
       ]
     },
     "CX-0159": {
-      "title": "CX-0159 Material Accounting v.1.0.0",
+      "title": "CX-0159 Material Accounting v.1.0.1",
       "link": "https://catenax-ev.github.io/docs/standards/CX-0159-Material-Accounting",
       "normative": [
-        "CX-0001",
         "CX-0002",
         "CX-0003",
         "CX-0018",
@@ -1254,9 +833,182 @@
         "CX-0152"
       ],
       "non_normative": [
+        "CX-0001",
         "CX-0117",
         "CX-0125",
         "CX-0131"
+      ],
+      "deprecated_refs": [],
+      "deprecated_models": [],
+      "bamm_models": [],
+      "semantic_models": []
+    },
+    "CX-0160": {
+      "title": "CX-0160 Battery Passport Data Management Base v.1.2.0",
+      "link": "https://catenax-ev.github.io/docs/standards/CX-0160-BatteryPassport",
+      "normative": [
+        "CX-0002",
+        "CX-0018",
+        "CX-0126",
+        "CX-0127",
+        "CX-0151",
+        "CX-0152"
+      ],
+      "non_normative": [
+        "CX-0003",
+        "CX-0143"
+      ],
+      "deprecated_refs": [],
+      "deprecated_models": [],
+      "bamm_models": [],
+      "semantic_models": [
+        "batterypass.carbon_footprint@1.0.0",
+        "batterypass.circularity@1.0.0",
+        "batterypass.circularity@1.0.1",
+        "batterypass.digital_nameplate@1.0.0",
+        "batterypass.handover_documentation@1.0.0",
+        "batterypass.material_composition@1.0.1",
+        "batterypass.product_condition@1.0.1",
+        "batterypass.technical_data@1.0.1",
+        "batterypass.technical_data@1.0.2",
+        "digital_nameplate@3.0.0",
+        "dpp.dpp_metadata@1.0.0"
+      ]
+    },
+    "CX-0161": {
+      "title": "CX-0161 ECU Crypto Material v1.0.0",
+      "link": "https://catenax-ev.github.io/docs/standards/CX-0161-ECUCryptoMaterial",
+      "normative": [
+        "CX-0001",
+        "CX-0002",
+        "CX-0018",
+        "CX-0127",
+        "CX-0151",
+        "CX-0152"
+      ],
+      "non_normative": [
+        "CX-0003",
+        "CX-0125"
+      ],
+      "deprecated_refs": [],
+      "deprecated_models": [],
+      "bamm_models": [],
+      "semantic_models": [
+        "crypto_material@1.0.0",
+        "ecu_crypto_material@1.0.0",
+        "serial_part@3.0.0",
+        "software_information@1.0.0"
+      ]
+    },
+    "CX-0162": {
+      "title": "CX-0162 eSDScom v1.0.0",
+      "link": "https://catenax-ev.github.io/docs/standards/CX-0162-eSDScom",
+      "normative": [
+        "CX-0002",
+        "CX-0010",
+        "CX-0018",
+        "CX-0126",
+        "CX-0151",
+        "CX-0152"
+      ],
+      "non_normative": [
+        "CX-0003"
+      ],
+      "deprecated_refs": [],
+      "deprecated_models": [],
+      "bamm_models": [],
+      "semantic_models": [
+        "esdscom@1.0.0"
+      ]
+    },
+    "CX-0163": {
+      "title": "CX-0163 Special Characteristics v.1.0.0",
+      "link": "https://catenax-ev.github.io/docs/standards/CX-0163-SpecialCharacteristics",
+      "normative": [
+        "CX-0018",
+        "CX-0127",
+        "CX-0151",
+        "CX-0152"
+      ],
+      "non_normative": [
+        "CX-0002",
+        "CX-0003"
+      ],
+      "deprecated_refs": [],
+      "deprecated_models": [],
+      "bamm_models": [],
+      "semantic_models": [
+        "special_characteristics.measurement@3.0.0"
+      ]
+    },
+    "CX-0164": {
+      "title": "CX-0164 Blocking Notifications v1.0.1",
+      "link": "https://catenax-ev.github.io/docs/standards/CX-0164-BlockingNotifications",
+      "normative": [
+        "CX-0018",
+        "CX-0151",
+        "CX-0152"
+      ],
+      "non_normative": [
+        "CX-0002",
+        "CX-0125",
+        "CX-0127"
+      ],
+      "deprecated_refs": [],
+      "deprecated_models": [],
+      "bamm_models": [],
+      "semantic_models": []
+    },
+    "CX-0165": {
+      "title": "CX-0165 Certificate of Analysis v.1.0.0",
+      "link": "https://catenax-ev.github.io/docs/standards/CX-0165-CertificateOfAnalysis",
+      "normative": [
+        "CX-0002",
+        "CX-0018",
+        "CX-0127",
+        "CX-0152"
+      ],
+      "non_normative": [
+        "CX-0003"
+      ],
+      "deprecated_refs": [],
+      "deprecated_models": [],
+      "bamm_models": [],
+      "semantic_models": [
+        "certificate_of_analysis@2.0.0"
+      ]
+    },
+    "CX-0166": {
+      "title": "CX-0166 Zero Km Failure v.1.0.0",
+      "link": "https://catenax-ev.github.io/docs/standards/CX-0166-ZeroKmFailure",
+      "normative": [
+        "CX-0002",
+        "CX-0018",
+        "CX-0126",
+        "CX-0127",
+        "CX-0152"
+      ],
+      "non_normative": [
+        "CX-0000"
+      ],
+      "deprecated_refs": [],
+      "deprecated_models": [],
+      "bamm_models": [],
+      "semantic_models": [
+        "quality_task@2.0.0",
+        "zero_km_failure@1.0.0"
+      ]
+    },
+    "CX-0167": {
+      "title": "CX-0167 BPN-DID Resolution v.1.0.0",
+      "link": "https://catenax-ev.github.io/docs/standards/CX-0167-BpnDidResolution",
+      "normative": [],
+      "non_normative": [
+        "CX-0006",
+        "CX-0010",
+        "CX-0018",
+        "CX-0049",
+        "CX-0050"
       ],
       "deprecated_refs": [],
       "deprecated_models": [],
@@ -1652,37 +1404,109 @@
     }
   },
   "withdrawn_standards": {
+    "CX-0001": {
+      "name": "CX-0001 Participant Agent Registration v1.2.1",
+      "last_seen_in": "Titan"
+    },
     "CX-0004": {
       "name": "CX-0004 Governance Process for Aspect models v1.0.1",
       "last_seen_in": "24.03"
     },
     "CX-0008": {
-      "name": "CX-0008 Relevant Standards for Conformity Assessments v1.1.0",
-      "last_seen_in": "Io"
+      "name": "CX-0008 Relevant standards for conformity assessments v1.1.0",
+      "last_seen_in": "24.03"
     },
     "CX-0011": {
       "name": "CX-0011 Issuing Agency v1.0.1",
-      "last_seen_in": "Jupiter"
+      "last_seen_in": "24.03"
     },
     "CX-0029": {
-      "name": "CX-0029 Product Carbon Footprint Rulebook v3.0.0",
-      "last_seen_in": "Jupiter"
+      "name": "CX-0029 Product Carbon Footprint Rulebook v2.0.0",
+      "last_seen_in": "24.03"
     },
     "CX-0030": {
       "name": "CX-0030 Aspect Model BoM As Specified v2.0.0",
-      "last_seen_in": "Io"
+      "last_seen_in": "24.03"
     },
     "CX-0031": {
       "name": "CX-0031 Data Model: Material For Homologation v1.1.1",
-      "last_seen_in": "Io"
+      "last_seen_in": "24.03"
     },
     "CX-0032": {
       "name": "CX-0032 Data Model: Part As Specified v1.0.1",
-      "last_seen_in": "Io"
+      "last_seen_in": "24.03"
+    },
+    "CX-0053": {
+      "name": "CX-0053 Discovery Finder and BPN Discovery Service APIs v1.1.1",
+      "last_seen_in": "Titan"
+    },
+    "CX-0055": {
+      "name": "CX-0055 Data Processing Patterns for IT System Integration v1.2.0",
+      "last_seen_in": "Titan"
+    },
+    "CX-0059": {
+      "name": "CX-0059 Use Case Behaviour Twin Endurance Predictor v2.0.1",
+      "last_seen_in": "Titan"
+    },
+    "CX-0077": {
+      "name": "CX-0077 Data Quality Dashboard v1.2.2",
+      "last_seen_in": "Titan"
+    },
+    "CX-0078": {
+      "name": "CX-0078 Bank Data Verification Dashboard v1.2.2",
+      "last_seen_in": "Titan"
+    },
+    "CX-0079": {
+      "name": "CX-0079 Natural Person Screening Dashboard v1.2.2",
+      "last_seen_in": "Titan"
+    },
+    "CX-0080": {
+      "name": "CX-0080 BPDM Fraud Prevention Service v1.1.1",
+      "last_seen_in": "Titan"
     },
     "CX-0094": {
       "name": "CX-0094 Aspect Model: Part Site In Formation As Planned v1.0.0",
-      "last_seen_in": "Io"
+      "last_seen_in": "24.03"
+    },
+    "CX-0105": {
+      "name": "CX-0105 Asset Tracking Use Case v1.1.0",
+      "last_seen_in": "Titan"
+    },
+    "CX-0115": {
+      "name": "CX-0115 Manufacturing Capability Exchange 1.0.1",
+      "last_seen_in": "Titan"
+    },
+    "CX-0116": {
+      "name": "CX-0116 Sanction Party Watchlist Dashboard v1.2.2",
+      "last_seen_in": "Titan"
+    },
+    "CX-0125": {
+      "name": "CX-0125 Traceability Use Case v2.3.1",
+      "last_seen_in": "Titan"
+    },
+    "CX-0129": {
+      "name": "CX-0129 Request for Quotation Exchange v2.0.1",
+      "last_seen_in": "Titan"
+    },
+    "CX-0133": {
+      "name": "CX-0133 Online Control and Simulation 2.0.1",
+      "last_seen_in": "Titan"
+    },
+    "CX-0138": {
+      "name": "CX-0138 Use Case Behaviour Twin Endurance Estimator v1.0.2",
+      "last_seen_in": "Titan"
+    },
+    "CX-0141": {
+      "name": "CX-0141 Use Case Behaviour Twin Health Indicator v1.0.1",
+      "last_seen_in": "Titan"
+    },
+    "CX-0142": {
+      "name": "CX-0142 Shop Floor Information Service v1.0.1",
+      "last_seen_in": "Titan"
+    },
+    "CX-0150": {
+      "name": "CX-0150 Logistics Use Case v1.2.1",
+      "last_seen_in": "Titan"
     }
   },
   "standard_issue_types": [
@@ -1709,19 +1533,39 @@
     }
   ],
   "models": {
-    "asset_tracker_links@2.0.0": [
-      "CX-0105"
-    ],
     "batch@3.0.0": [
       "CX-0127"
     ],
     "battery.battery_pass@5.0.0": [
       "CX-0117",
-      "CX-0131",
-      "CX-0143"
+      "CX-0131"
     ],
-    "battery.battery_pass@6.1.0": [
-      "CX-0143"
+    "batterypass.carbon_footprint@1.0.0": [
+      "CX-0160"
+    ],
+    "batterypass.circularity@1.0.0": [
+      "CX-0160"
+    ],
+    "batterypass.circularity@1.0.1": [
+      "CX-0160"
+    ],
+    "batterypass.digital_nameplate@1.0.0": [
+      "CX-0160"
+    ],
+    "batterypass.handover_documentation@1.0.0": [
+      "CX-0160"
+    ],
+    "batterypass.material_composition@1.0.1": [
+      "CX-0160"
+    ],
+    "batterypass.product_condition@1.0.1": [
+      "CX-0160"
+    ],
+    "batterypass.technical_data@1.0.1": [
+      "CX-0160"
+    ],
+    "batterypass.technical_data@1.0.2": [
+      "CX-0160"
     ],
     "binary_exchange@1.0.0": [
       "CX-0151"
@@ -1729,9 +1573,8 @@
     "business_partner_certificate@3.1.0": [
       "CX-0135"
     ],
-    "classified_load_spectrum@1.0.0": [
-      "CX-0059",
-      "CX-0138"
+    "crypto_material@1.0.0": [
+      "CX-0161"
     ],
     "days_of_supply@2.0.0": [
       "CX-0157"
@@ -1748,8 +1591,17 @@
     "digital_engineering_master_data@1.0.0": [
       "CX-0154"
     ],
+    "digital_nameplate@3.0.0": [
+      "CX-0160"
+    ],
+    "dpp.dpp_metadata@1.0.0": [
+      "CX-0160"
+    ],
     "early_warning_notification@1.0.0": [
       "CX-0123"
+    ],
+    "esdscom@1.0.0": [
+      "CX-0162"
     ],
     "essincident@3.0.0": [
       "CX-0144"
@@ -1758,14 +1610,12 @@
       "CX-0123"
     ],
     "fleet.claim_data@2.0.0": [
-      "CX-0123",
       "CX-0131"
     ],
     "fleet.claim_data@3.0.0": [
       "CX-0123"
     ],
     "fleet.diagnostic_data@2.0.0": [
-      "CX-0123",
       "CX-0131"
     ],
     "fleet.diagnostic_data@3.0.0": [
@@ -1774,14 +1624,8 @@
     "fleet.vehicles@2.1.0": [
       "CX-0131"
     ],
-    "fleet.vehicles@3.0.0": [
-      "CX-0123"
-    ],
     "fleet.vehicles@4.0.0": [
       "CX-0123"
-    ],
-    "generic.digital_product_passport@4.0.0": [
-      "CX-0143"
     ],
     "generic.digital_product_passport@6.1.0": [
       "CX-0143"
@@ -1792,11 +1636,29 @@
     "id_based_request_for_update@3.0.0": [
       "CX-0128"
     ],
-    "iot_sensor_data@2.0.0": [
-      "CX-0105"
+    "industry_core.batch@4.0.0": [
+      "CX-0127"
     ],
-    "iot_sensor_device_definition@2.0.0": [
-      "CX-0105"
+    "industry_core.just_in_sequence_part@4.0.0": [
+      "CX-0127"
+    ],
+    "industry_core.part_type@2.0.0": [
+      "CX-0126"
+    ],
+    "industry_core.serial_part@4.0.0": [
+      "CX-0127"
+    ],
+    "industry_core.single_level_bom_as_built@4.0.0": [
+      "CX-0127"
+    ],
+    "industry_core.single_level_bom_as_planned@4.0.0": [
+      "CX-0126"
+    ],
+    "industry_core.single_level_usage_as_built@4.0.0": [
+      "CX-0127"
+    ],
+    "industry_core.single_level_usage_as_planned@3.0.0": [
+      "CX-0126"
     ],
     "item_stock@2.0.0": [
       "CX-0157"
@@ -1806,14 +1668,10 @@
       "CX-0127"
     ],
     "manufactured_parts_quality_information@2.1.0": [
-      "CX-0123",
       "CX-0131"
     ],
     "manufactured_parts_quality_information@3.0.0": [
       "CX-0123"
-    ],
-    "manufacturing_capability@3.1.0": [
-      "CX-0115"
     ],
     "market_place_offer@2.0.0": [
       "CX-0117",
@@ -1822,17 +1680,11 @@
     "material_demand@1.0.0": [
       "CX-0002"
     ],
-    "material_flow_scenario_request@2.0.0": [
-      "CX-0133"
-    ],
     "material_for_homologation@1.0.0": [
       "CX-0131"
     ],
     "material_recycling_certificate@1.0.0": [
       "CX-0131"
-    ],
-    "packing_list@1.0.0": [
-      "CX-0150"
     ],
     "part_as_specified@2.0.0": [
       "CX-0131"
@@ -1841,16 +1693,12 @@
       "CX-0126"
     ],
     "parts_analyses@3.0.0": [
-      "CX-0123",
       "CX-0131"
     ],
     "parts_analyses@4.0.0": [
       "CX-0123"
     ],
-    "pcf@7.0.0": [
-      "CX-0136"
-    ],
-    "pcf@8.0.0": [
+    "pcf@10.0.0": [
       "CX-0136"
     ],
     "pcf@9.0.0": [
@@ -1860,15 +1708,17 @@
       "CX-0157"
     ],
     "quality_task@2.0.0": [
-      "CX-0123",
-      "CX-0131"
+      "CX-0131",
+      "CX-0166"
     ],
     "quality_task@3.0.0": [
       "CX-0123"
     ],
     "quality_task_attachment@2.0.0": [
-      "CX-0123",
       "CX-0131"
+    ],
+    "quality_task_attachment@3.0.0": [
+      "CX-0123"
     ],
     "refurbishing_certificate@3.0.0": [
       "CX-0131"
@@ -1879,15 +1729,6 @@
     "repair_certificate@1.0.0": [
       "CX-0131"
     ],
-    "report_8d@1.0.0": [
-      "CX-0123"
-    ],
-    "request_for_quotation@3.0.0": [
-      "CX-0129"
-    ],
-    "requirement@1.0.0": [
-      "CX-0155"
-    ],
     "return_request@2.0.0": [
       "CX-0117",
       "CX-0131"
@@ -1896,9 +1737,7 @@
       "CX-0131"
     ],
     "rul@1.0.0": [
-      "CX-0059",
-      "CX-0131",
-      "CX-0138"
+      "CX-0131"
     ],
     "sbom@1.0.0": [
       "CX-0158"
@@ -1907,33 +1746,15 @@
       "CX-0131"
     ],
     "serial_part@3.0.0": [
-      "CX-0127"
-    ],
-    "shared.bill_of_process@1.1.0": [
-      "CX-0129"
+      "CX-0127",
+      "CX-0161"
     ],
     "shared.message_header@3.0.0": [
-      "CX-0129",
       "CX-0151",
       "CX-0154"
     ],
     "shared.part_site_information_as_built@2.0.0": [
       "CX-0005"
-    ],
-    "shared.shopfloor_information_types@2.0.0": [
-      "CX-0142"
-    ],
-    "shopfloor_information.get_production_forecast@2.0.0": [
-      "CX-0142"
-    ],
-    "shopfloor_information.get_production_tracking@1.0.0": [
-      "CX-0142"
-    ],
-    "shopfloor_information.provide_production_forecast@2.0.0": [
-      "CX-0142"
-    ],
-    "shopfloor_information.provide_production_tracking@1.0.0": [
-      "CX-0142"
     ],
     "short_term_material_demand@1.0.0": [
       "CX-0157"
@@ -1958,20 +1779,17 @@
       "CX-0005",
       "CX-0126"
     ],
-    "traction_battery_code@2.0.0": [
-      "CX-0125"
+    "software_information@1.0.0": [
+      "CX-0161"
     ],
-    "transmission.transmission_pass@2.0.0": [
-      "CX-0143"
+    "special_characteristics.measurement@3.0.0": [
+      "CX-0163"
     ],
     "transmission.transmission_pass@3.1.0": [
       "CX-0143"
     ],
     "us_tariff_information@2.0.0": [
       "CX-0153"
-    ],
-    "user_estimated_loading@1.0.0": [
-      "CX-0138"
     ],
     "vehicle.product_description@3.0.0": [
       "CX-0131"
@@ -1995,7 +1813,7 @@
       "CX-0128"
     ],
     "zero_km_failure@1.0.0": [
-      "CX-0125"
+      "CX-0166"
     ]
   }
 }
