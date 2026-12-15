@@ -1183,7 +1183,7 @@
           "detail": [
             {
               "target": "batterypass.material_composition@1.0.2",
-              "latest_release": "batterypass.material_composition@1.0.3"
+              "latest_release": "batterypass.material_composition@1.0.4"
             }
           ]
         },
@@ -1566,6 +1566,66 @@
     "batterypass.material_composition@1.0.3": {
       "name": "batterypass.material_composition",
       "version": "1.0.3",
+      "family": "SAMM",
+      "source": "idta",
+      "status": "release",
+      "total": 6,
+      "issues": {
+        "older_release_exists": {
+          "count": 1,
+          "detail": [
+            {
+              "latest_release": "batterypass.material_composition@1.0.4"
+            }
+          ]
+        },
+        "orphan_isolated": {
+          "count": 1,
+          "detail": [
+            {
+              "name": "CASNumberConstraint",
+              "kind": "Characteristic",
+              "file": "MaterialComposition"
+            }
+          ]
+        },
+        "orphan_unreachable": {
+          "count": 1,
+          "detail": [
+            {
+              "name": "CASNumberConstraint",
+              "kind": "Characteristic",
+              "file": "MaterialComposition"
+            }
+          ]
+        },
+        "key_element_missing_description": {
+          "count": 1,
+          "detail": [
+            {
+              "name": "componentName",
+              "kind": "Property",
+              "file": "MaterialComposition"
+            }
+          ]
+        },
+        "missing_release_notes": {
+          "count": 1,
+          "detail": [
+            "data/smt-semantic-models/io.admin-shell.idta.batterypass.material_composition/RELEASE_NOTES.md"
+          ]
+        },
+        "missing_gen_docs": {
+          "count": 1,
+          "detail": [
+            "MaterialComposition"
+          ]
+        }
+      }
+    },
+    "batterypass.material_composition@1.0.4": {
+      "name": "batterypass.material_composition",
+      "version": "1.0.4",
       "family": "SAMM",
       "source": "idta",
       "status": "release",
@@ -9871,22 +9931,6 @@
               "using": "SAMM 2.1.0",
               "latest": "SAMM 2.2.0"
             }
-          ]
-        }
-      }
-    },
-    "material@": {
-      "name": "material",
-      "version": "",
-      "family": "",
-      "source": "catenax",
-      "status": "undefined",
-      "total": 1,
-      "issues": {
-        "missing_files": {
-          "count": 1,
-          "detail": [
-            "version"
           ]
         }
       }
